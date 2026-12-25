@@ -68,6 +68,7 @@
   height: auto;
   border: 0;
   background: #111;
+  object-fit: contain;
 }
 .ep-libras-gallery-heading {
   display: flex;

@@ -8,19 +8,17 @@ P.add_argument('--browser',default='chromium',choices=['chromium','firefox','web
 P.add_argument('--base',default='http://127.0.0.1:8765')
 P.add_argument('--output',default='libras-inspecao')
 P.add_argument('--all',action='store_true',help='Percorrer todas as fichas no desktop Chromium')
-P.add_argument('--live-player',action='store_true',help='Carregar YouTube na inspeção visual; não testa reprodução')
+
 A=P.parse_args();ROOT=Path(__file__).resolve().parent.parent
 base=A.base.rstrip('/');data=json.loads((ROOT/'assets/elementos-fichas.json').read_text());out=Path(A.output);out.mkdir(parents=True,exist_ok=True)
-checks=[];failures=[]
+checks=[];failures=[];playback=[]
+refs={x['z']:x['recorte'] for x in json.loads((ROOT/'assets/libras/referencias-ufsm.json').read_text())['elementos']}
 representatives=[data[i-1] for i in [1,6,11,26,53,92,104,118]]
 with sync_playwright() as pw:
  browser=getattr(pw,A.browser).launch(headless=True)
  for width,height,items in [(1440,900,data if A.all and A.browser=='chromium' else representatives),(390,844,representatives),(320,568,[data[i-1] for i in [1,6,11,118]])]:
   ctx=browser.new_context(viewport={'width':width,'height':height},service_workers='block',reduced_motion='reduce')
   page=ctx.new_page(); errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
-  # Isolate layout tests from third-party availability. With --live-player, the actual player loads.
-  if not A.live_player:
-   page.route('https://www.youtube-nocookie.com/embed/**',lambda route:route.fulfill(status=200,content_type='text/html',body='<html><body style="margin:0;background:#111;color:#eee;display:grid;place-content:center;height:100vh;font:16px sans-serif">Reprodutor externo isolado no teste</body></html>'))
   for row in items:
    errors.clear()
    try:
@@ -31,9 +29,20 @@ with sync_playwright() as pw:
     page.locator('#libras img').evaluate_all("(imgs) => imgs.forEach(i=>i.loading='eager')")
     page.wait_for_function("Array.from(document.querySelectorAll('#libras img')).every(i=>i.complete && i.naturalWidth>0)",timeout=10000)
     assert page.locator('#libras .ep-libras-art').count()==4
-    iframe=section.locator('iframe.ep-libras-player')
-    assert iframe.count()==1 and iframe.get_attribute('src').startswith('https://www.youtube-nocookie.com/embed/5fJk5y7ufbA?')
-    assert iframe.bounding_box()['height']>=200 and iframe.bounding_box()['width']>=200
+    video=section.locator('video.ep-libras-player')
+    assert video.count()==1 and video.locator('source').get_attribute('src')==refs[row['z']]['url']
+    assert video.bounding_box()['height']>=200 and video.bounding_box()['width']>=200
+    assert video.get_attribute('controls') is not None
+    page.wait_for_function("v=>v.readyState>=1 || v.error!==null",arg=video.element_handle(),timeout=20000)
+    info=video.evaluate("v=>({duration:v.duration,error:v.error?.message||null,width:v.videoWidth,height:v.videoHeight})")
+    assert not info['error'] and info['width']>0 and info['height']>0,info
+    assert abs(info['duration']-refs[row['z']]['duracao_s'])<.35,info
+    # Actual playback of representative public and archived clips on each browser.
+    if width==1440 and row['z'] in [6,11,26,104,118]:
+     video.evaluate("async v=>{v.muted=true;await v.play()}")
+     page.wait_for_function("v=>v.currentTime>.15",arg=video.element_handle(),timeout=15000)
+     video.evaluate("v=>v.pause()")
+     playback.append(row['z'])
     assert section.locator('details:not([open])').count()==1
     assert len(section.inner_text().split())<=35
     if row['z']==6:
@@ -58,17 +67,17 @@ with sync_playwright() as pw:
    page.wait_for_url('**/elementos/carbono/#libras')
    assert page.locator('#libras h2').inner_text()=='O elemento em Libras'
    page.locator('body').evaluate("(b)=>b.dataset.theme='dark'")
+   page.wait_for_function("v=>v.readyState>=1",arg=page.locator("video.ep-libras-player").element_handle(),timeout=20000)
    page.locator('#libras').screenshot(path=str(out/f'carbono-dark-{width}.png'),animations='disabled')
   except Exception as err: failures.append((width,'home',str(err)))
   ctx.close()
  # HTML chapters must still work without JS.
  ctx=browser.new_context(viewport={'width':390,'height':844},java_script_enabled=False,service_workers='block')
  page=ctx.new_page()
- if not A.live_player: page.route('https://www.youtube-nocookie.com/embed/**',lambda route:route.fulfill(status=200,content_type='text/html',body=''))
  page.goto(base+'/elementos/carbono/#libras')
  assert page.locator('#libras .ep-libras-art').count()==4
  ctx.close();browser.close()
-result={'browser':A.browser,'pages_checked':len(checks),'failures':failures,'live_player':A.live_player}
+result={'browser':A.browser,'pages_checked':len(checks),'failures':failures,'native_playback_verified':playback}
 (out/'result.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
 print(json.dumps(result,ensure_ascii=False))
 assert not failures

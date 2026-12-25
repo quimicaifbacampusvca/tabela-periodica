@@ -3,10 +3,10 @@
 from pathlib import Path
 from html.parser import HTMLParser
 import collections, json, re, hashlib, math
-from urllib.parse import urlparse, parse_qs
+from urllib.parse import urlparse
 ROOT=Path(__file__).resolve().parent.parent
 class Parse(HTMLParser):
- def __init__(self): super().__init__(); self.ids=[];self.sections=[];self.img=[];self.links=[];self.iframes=[]
+ def __init__(self): super().__init__(); self.ids=[];self.sections=[];self.img=[];self.links=[];self.iframes=[];self.videos=[];self.sources=[]
  def handle_starttag(self,tag,attrs):
   a=dict(attrs)
   if 'id' in a:self.ids.append(a['id'])
@@ -14,6 +14,8 @@ class Parse(HTMLParser):
   if tag=='img':self.img.append(a)
   if tag=='a':self.links.append(a.get('href',''))
   if tag=='iframe':self.iframes.append(a)
+  if tag=='video':self.videos.append(a)
+  if tag=='source':self.sources.append(a)
 m=json.loads((ROOT/'assets/colecao/libras/manifesto.json').read_text())
 f=json.loads((ROOT/'assets/elementos-fichas.json').read_text())
 r=json.loads((ROOT/'assets/libras/referencias-ufsm.json').read_text())
@@ -39,17 +41,21 @@ for e in f:
  assert letters==list(e['symbol'].upper()),(path,letters)
  for ch in letters:assert (ROOT/f'assets/libras/datilologia/{ch}.webp').is_file()
  assert refs[e['z']]['symbol']==e['symbol'] and refs[e['z']]['url'] in p.links
- assert not re.search(r'<video\b|\.mp4',sec),path
- assert len(p.iframes)==1,path
- iframe=p.iframes[0]; u=urlparse(iframe['src']);q=parse_qs(u.query);ref=refs[e['z']]
- assert u.scheme=='https' and u.netloc=='www.youtube-nocookie.com' and u.path=='/embed/5fJk5y7ufbA',path
- assert q['start']==[str(math.floor(ref['inicio_s']))] and q['end']==[str(math.ceil(ref['fim_exclusivo_s']))],path
- assert iframe.get('title') and 'allowfullscreen' in iframe and 'autoplay' not in q,path
+ assert not p.iframes and len(p.videos)==1,path
+ video=p.videos[0];ref=refs[e['z']]['recorte']
+ sources=[x for x in p.sources if x.get('type')=='video/mp4']
+ assert len(sources)==1 and sources[0]['src']==ref['url'],path
+ u=urlparse(ref['url'])
+ assert u.scheme=='https' and u.netloc=='raw.githubusercontent.com' and u.path=='/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/'+ref['arquivo'],path
+ assert video.get('aria-label') and 'controls' in video and 'playsinline' in video and 'autoplay' not in video,path
+ assert re.fullmatch('[0-9a-f]{40}',ref['git_blob_sha']) and ref['duracao_s']>0,path
  assert sec.count('<details class="ep-libras-source ep-libras-details">')==1,path
  visible=re.sub(r'<details.*?</details>','',sec,flags=re.S)
  assert len(re.findall(r'\S+',re.sub(r'<[^>]+>',' ',visible)))<=35,path
  assert '#libras' in p.links
 home=Parse();home.feed((ROOT/'index.html').read_text())
 assert '#libras' in home.links and len([x for x in home.links if x.startswith('elementos/') and x.endswith('/#libras')])==118
+assert len({x['recorte']['url'] for x in refs.values()})==118
+assert collections.Counter(x['recorte']['arquivo'].split('/')[0] for x in refs.values())=={'archive':68,'public':50}
 assert not list((ROOT/'assets/libras').rglob('*.mp4'))
-print('118 fichas, 354 artes complementares íntegras, 24 matrizes de letras, menu 01–07, 118 reprodutores UFSM e texto visível reduzido; nenhum MP4 redistribuído.')
+print('118 fichas, 354 artes complementares íntegras, 24 matrizes de letras, menu 01–07, 118 recortes existentes vinculados (50 públicos + 68 arquivados), sem duplicar MP4 no Cordel.')

@@ -1,4 +1,4 @@
-const CACHE = "cordel-varal-v89-libras-visual";
+const CACHE = "cordel-varal-v90-libras-recortes";
 const ROOT = new URL("./", self.location.href).href;
 // Critical UI files must be revalidated online, not served indefinitely from
 // an older app-shell cache. Offline fallback keeps the PWA usable.
