@@ -1,0 +1,235 @@
+/* Seção 04 — prioridade visual, detalhes disponíveis sob demanda. */
+.ep-libras-language {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .75rem;
+  margin: 1rem 0 1.2rem;
+  align-items: stretch;
+}
+.ep-libras-panel, .ep-libras-art {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  min-width: 0;
+}
+.ep-libras-panel {
+  padding: .65rem;
+  border-top: 3px solid var(--element-color, var(--accent));
+}
+.ep-libras-section h3, .home-libras-section h2 {
+  margin: 0;
+}
+.ep-libras-panel h3 {
+  text-align: center;
+  font-size: clamp(.95rem, 2.2vw, 1.2rem);
+}
+.ep-libras-letters {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: .5rem;
+  list-style: none;
+  padding: 0;
+  margin: .55rem 0 0;
+}
+.ep-letter {
+  flex: 0 1 6rem;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  min-width: 0;
+  border: 1px solid var(--line);
+  padding: .25rem;
+  background: var(--paper);
+  text-align: center;
+  box-sizing: border-box;
+}
+.ep-letter img {
+  width: 100%;
+  height: clamp(92px, 15vw, 145px);
+  object-fit: contain;
+  background: #fff;
+  box-sizing: border-box;
+}
+.ep-letter strong {
+  display: block;
+  font: 700 1.15rem/1.2 CordelSerif, Georgia, serif;
+  margin-top: .1rem;
+}
+/* O reprodutor é a única interface audiovisual visível. */
+.ep-libras-video {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.ep-libras-player {
+  display: block;
+  width: 100%;
+  min-height: 200px;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: 0;
+  background: #111;
+  object-fit: contain;
+}
+.ep-libras-gallery-heading {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .25rem;
+  margin: 0 0 .65rem;
+}
+.ep-libras-gallery-heading h3 { font-size: clamp(1rem, 2.4vw, 1.25rem); }
+.ep-libras-research-label {
+  font-size: .73rem;
+  color: var(--muted);
+}
+.ep-libras-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(.4rem, 1.5vw, .85rem);
+}
+.ep-libras-art {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+.ep-libras-image {
+  box-sizing: border-box;
+  padding: clamp(.2rem, 1vw, .65rem);
+  background: var(--paper);
+  aspect-ratio: 640 / 427;
+  display: grid;
+  place-items: center;
+}
+.ep-libras-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  max-height: 100%;
+}
+.ep-libras-art figcaption {
+  display: grid;
+  place-items: center;
+  padding: .45rem .25rem;
+  text-align: center;
+  border-top: 1px solid var(--line);
+  flex: 1;
+}
+.ep-libras-tag {
+  color: var(--ink);
+  font-size: clamp(.65rem, 1.5vw, .78rem);
+  line-height: 1.25;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+.ep-libras-note {
+  font-size: .8rem;
+  color: var(--muted);
+  line-height: 1.55;
+}
+.ep-libras-details {
+  margin-top: .8rem;
+  border-top: 1px solid var(--line);
+}
+.ep-libras-details summary {
+  cursor: pointer;
+  display: list-item;
+  padding: .75rem .25rem;
+  min-height: 44px;
+  box-sizing: border-box;
+  font-size: .84rem;
+  font-weight: 650;
+}
+.ep-libras-details p, .ep-libras-details li {
+  font-size: .85rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.ep-libras-contexts {
+  padding-left: 1.1rem;
+  margin: .4rem 0 .8rem;
+}
+.ep-libras-contexts li { margin: .6rem 0; }
+.ep-libras-contexts p { margin: .2rem 0; }
+.ep-libras-reference h4 { margin: .75rem 0 .4rem; }
+.ep-libras-research {
+  border-left: 3px solid var(--element-color, var(--accent));
+  padding: .5rem .65rem;
+  background: var(--soft);
+}
+.home-libras-section {
+  border-block: 2px solid var(--ink);
+  padding-block: clamp(1.5rem, 4vw, 2.7rem);
+  margin: 2rem 0;
+  scroll-margin-top: 1rem;
+}
+.home-libras-heading { max-width: 48rem; }
+.home-libras-heading p:not(.eyebrow) { line-height: 1.7; }
+.home-libras-picker {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  margin-top: 1rem;
+  padding: .7rem 1rem;
+}
+.home-libras-picker > summary {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  font-weight: 650;
+  color: var(--ink);
+}
+.home-libras-picker[open] > summary { border-bottom: 1px solid var(--line); }
+.home-libras-search { display: grid; gap: .4rem; margin-top: 1rem; font-size: .85rem; }
+.home-libras-search[hidden], .home-libras-list > li[hidden] { display: none !important; }
+.home-libras-search input {
+  all: revert;
+  box-sizing: border-box;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  border: 1px solid var(--line);
+  padding: .65rem;
+  min-height: 44px;
+  width: min(100%, 28rem);
+}
+#libras-search-status { font-size: .8rem; color: var(--muted); }
+.home-libras-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: .5rem;
+}
+.home-libras-list a {
+  display: grid;
+  grid-template-columns: 2rem 2rem minmax(0, 1fr);
+  align-items: center;
+  min-height: 44px;
+  gap: .35rem;
+  padding: .4rem .55rem;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: .8rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  overflow-wrap: anywhere;
+}
+.home-libras-list a:hover { background: var(--soft); }
+.home-libras-list a small { color: var(--muted); }
+.home-libras-list a strong { font-size: 1.05rem; }
+.ep-libras-section a:focus-visible,
+.ep-libras-section summary:focus-visible,
+.ep-libras-player:focus-visible,
+.home-libras-section a:focus-visible,
+.home-libras-section summary:focus-visible,
+.home-libras-search input:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+@container (max-width: 43rem) {
+  .ep-libras-language { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 700px) {
+  .ep-libras-language { grid-template-columns: minmax(0, 1fr); }
+}
+@media print { .ep-libras-section, .home-libras-section { display: none !important; } }

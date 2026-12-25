@@ -1,8 +1,10 @@
-const CACHE = "cordel-varal-v87-mass-arrow";
+const CACHE = "cordel-varal-v90-libras-recortes";
 const ROOT = new URL("./", self.location.href).href;
 // Critical UI files must be revalidated online, not served indefinitely from
 // an older app-shell cache. Offline fallback keeps the PWA usable.
 const LIVE_ASSETS = new Set([
+  "assets/libras.css",
+  "assets/libras-index.js",
   "assets/style.css",
   "assets/cordel-collection.css",
   "assets/element-page.css",
@@ -79,6 +81,35 @@ const LIVE_ASSETS = new Set([
   "assets/book-intro.css"
 ]);
 const FILES = [
+  "assets/libras.css",
+  "assets/libras-index.js",
+  "assets/libras/referencias-ufsm.json",
+  "assets/colecao/libras/manifesto.json",
+  "assets/libras/datilologia/A.webp",
+  "assets/libras/datilologia/B.webp",
+  "assets/libras/datilologia/C.webp",
+  "assets/libras/datilologia/D.webp",
+  "assets/libras/datilologia/E.webp",
+  "assets/libras/datilologia/F.webp",
+  "assets/libras/datilologia/G.webp",
+  "assets/libras/datilologia/H.webp",
+  "assets/libras/datilologia/I.webp",
+  "assets/libras/datilologia/K.webp",
+  "assets/libras/datilologia/L.webp",
+  "assets/libras/datilologia/M.webp",
+  "assets/libras/datilologia/N.webp",
+  "assets/libras/datilologia/O.webp",
+  "assets/libras/datilologia/P.webp",
+  "assets/libras/datilologia/R.webp",
+  "assets/libras/datilologia/S.webp",
+  "assets/libras/datilologia/T.webp",
+  "assets/libras/datilologia/U.webp",
+  "assets/libras/datilologia/V.webp",
+  "assets/libras/datilologia/W.webp",
+  "assets/libras/datilologia/X.webp",
+  "assets/libras/datilologia/Y.webp",
+  "assets/libras/datilologia/Z.webp",
+
   "assets/element-page.css",
   "assets/element-page.js",
   "assets/folhetos/cenas/001-01.webp",
@@ -694,7 +725,15 @@ self.addEventListener("fetch", (event) => {
           }
         }
         const hit = await cache.match(req, { ignoreSearch: true });
-        if (!hit) return fetch(req);
+        if (!hit) {
+          const response = await fetch(req);
+          // As gravuras complementares não bloqueiam a instalação do aplicativo.
+          // Cada arte consultada online fica disponível no cache para leitura posterior.
+          if (response.ok && /^assets\/colecao\/libras\/z\d{3}-libras-[abc]\.webp$/.test(localPath)) {
+            event.waitUntil(cache.put(req, response.clone()));
+          }
+          return response;
+        }
         const range = req.headers.get("range");
         return range && (url.pathname.endsWith(".mp4") || url.pathname.endsWith(".pdf"))
           ? partialVideo(hit, range)

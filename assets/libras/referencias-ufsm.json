@@ -1,0 +1,1781 @@
+{
+  "projeto": "Projeto Tabela Periódica em Libras (UFSM)",
+  "origem_indice": "Raízes da Matéria, acervo de pesquisa, commit 2f2e817ba21c81158cd101563d91eee330bc62cd",
+  "videos_publicados_no_cordel": false,
+  "elementos": [
+    {
+      "z": 1,
+      "symbol": "H",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=1s",
+      "inicio_s": 3.536867,
+      "fim_exclusivo_s": 6.539867,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S108.mp4",
+        "arquivo": "public/libras/videos/S108.mp4",
+        "git_blob_sha": "ab52d063d3cde9cc09d258625680579b3de6967f",
+        "duracao_s": 3.003,
+        "estado_original": "Recorte aprovado pelo usuário; validação linguística pendente"
+      }
+    },
+    {
+      "z": 2,
+      "symbol": "He",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=27s",
+      "inicio_s": 29.6296,
+      "fim_exclusivo_s": 31.6316,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S038.mp4",
+        "arquivo": "public/libras/videos/S038.mp4",
+        "git_blob_sha": "6c8db736098d382daada4911f04cbc20ff0819f7",
+        "duracao_s": 2.002,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 3,
+      "symbol": "Li",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=32s",
+      "inicio_s": 35.068367,
+      "fim_exclusivo_s": 37.2372,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S079.mp4",
+        "arquivo": "public/libras/videos/S079.mp4",
+        "git_blob_sha": "500d2e25d73f1da5de7307f2572b05ffd1fcb830",
+        "duracao_s": 2.168833,
+        "estado_original": "Recorte aprovado pelo usuário; validação linguística pendente"
+      }
+    },
+    {
+      "z": 4,
+      "symbol": "Be",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=56s",
+      "inicio_s": 58.4584,
+      "fim_exclusivo_s": 60.4604,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S017.mp4",
+        "arquivo": "public/libras/videos/S017.mp4",
+        "git_blob_sha": "e5d47e34c3604740c104959d021698e0fc530c35",
+        "duracao_s": 2.002,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 5,
+      "symbol": "B",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=62s",
+      "inicio_s": 63.2632,
+      "fim_exclusivo_s": 64.4644,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S044.mp4",
+        "arquivo": "public/libras/videos/S044.mp4",
+        "git_blob_sha": "5f1e69ad2fcf5bed6bada8124770573ab43e58bb",
+        "duracao_s": 1.2012,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 6,
+      "symbol": "C",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=66s",
+      "inicio_s": 68.068,
+      "fim_exclusivo_s": 70.07,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S046.mp4",
+        "arquivo": "public/libras/videos/S046.mp4",
+        "git_blob_sha": "e31d70aedcc4cd94831d690ddc21b77d4d1a2f3c",
+        "duracao_s": 2.002,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 7,
+      "symbol": "N",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=91s",
+      "inicio_s": 93.6936,
+      "fim_exclusivo_s": 96.096,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S058.mp4",
+        "arquivo": "public/libras/videos/S058.mp4",
+        "git_blob_sha": "33c8a271d26e06a323be60ea69b245743285b5eb",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 8,
+      "symbol": "O",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=121s",
+      "inicio_s": 123.3232,
+      "fim_exclusivo_s": 125.7256,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S089.mp4",
+        "arquivo": "public/libras/videos/S089.mp4",
+        "git_blob_sha": "1fb9a188ab4919b7b6507f1057d3493c10ad5fce",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 9,
+      "symbol": "F",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=145s",
+      "inicio_s": 147.3472,
+      "fim_exclusivo_s": 149.7496,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S020.mp4",
+        "arquivo": "public/libras/videos/S020.mp4",
+        "git_blob_sha": "d895cf9f9c4872e99da15acffd2348c7c8339701",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 10,
+      "symbol": "Ne",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=183s",
+      "inicio_s": 184.184,
+      "fim_exclusivo_s": 186.186,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S075.mp4",
+        "arquivo": "public/libras/videos/S075.mp4",
+        "git_blob_sha": "e6fff6ad1ca0f8397250f56516dd1a0ac383a451",
+        "duracao_s": 2.002,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 11,
+      "symbol": "Na",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=187s",
+      "inicio_s": 188.6885,
+      "fim_exclusivo_s": 191.0909,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S059.mp4",
+        "arquivo": "public/libras/videos/S059.mp4",
+        "git_blob_sha": "738ee15d4b8a4946ee419f19b40182d92e7fe949",
+        "duracao_s": 2.4024,
+        "estado_original": "Recorte aprovado pelo usuário; validação linguística pendente"
+      }
+    },
+    {
+      "z": 12,
+      "symbol": "Mg",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=192s",
+      "inicio_s": 194.194,
+      "fim_exclusivo_s": 196.5964,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S092.mp4",
+        "arquivo": "public/libras/videos/S092.mp4",
+        "git_blob_sha": "f603f1e814e88fea20cb8e472fdd7e802432b880",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 13,
+      "symbol": "Al",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=197s",
+      "inicio_s": 199.7996,
+      "fim_exclusivo_s": 202.202,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S031.mp4",
+        "arquivo": "public/libras/videos/S031.mp4",
+        "git_blob_sha": "c72260299659ca527ab7ad53e85fd5ac800b6e77",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 14,
+      "symbol": "Si",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=222s",
+      "inicio_s": 224.224,
+      "fim_exclusivo_s": 227.0268,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S116.mp4",
+        "arquivo": "public/libras/videos/S116.mp4",
+        "git_blob_sha": "a6094277a4388de832518e05927a7b1a5011a449",
+        "duracao_s": 2.8028,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 15,
+      "symbol": "P",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=243s",
+      "inicio_s": 245.0448,
+      "fim_exclusivo_s": 247.8476,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S052.mp4",
+        "arquivo": "public/libras/videos/S052.mp4",
+        "git_blob_sha": "8be391ae7807f2dc0d616c8580e8c5960ad107bc",
+        "duracao_s": 2.8028,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 16,
+      "symbol": "S",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=262s",
+      "inicio_s": 263.8636,
+      "fim_exclusivo_s": 265.4652,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S002.mp4",
+        "arquivo": "public/libras/videos/S002.mp4",
+        "git_blob_sha": "38b8370273c494d755921f64f2919272bdf4eec6",
+        "duracao_s": 1.6016,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 17,
+      "symbol": "Cl",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=268s",
+      "inicio_s": 269.8696,
+      "fim_exclusivo_s": 271.8716,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S022.mp4",
+        "arquivo": "public/libras/videos/S022.mp4",
+        "git_blob_sha": "ba8e4f14037413687060e5446802dffde615bc54",
+        "duracao_s": 2.002,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 18,
+      "symbol": "Ar",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=273s",
+      "inicio_s": 275.4752,
+      "fim_exclusivo_s": 277.8776,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S077.mp4",
+        "arquivo": "public/libras/videos/S077.mp4",
+        "git_blob_sha": "b60f4a4dec4fdc3e92f2a6be70fb581baa710c66",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 19,
+      "symbol": "K",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=279s",
+      "inicio_s": 279.112167,
+      "fim_exclusivo_s": 281.014067,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S043.mp4",
+        "arquivo": "public/libras/videos/S043.mp4",
+        "git_blob_sha": "5d64d7ed574e35169f95a422128dcb686ea04d87",
+        "duracao_s": 1.9019,
+        "estado_original": "Recorte aprovado pelo usuário; validação linguística pendente"
+      }
+    },
+    {
+      "z": 20,
+      "symbol": "Ca",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=282s",
+      "inicio_s": 283.8836,
+      "fim_exclusivo_s": 286.6864,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S041.mp4",
+        "arquivo": "public/libras/videos/S041.mp4",
+        "git_blob_sha": "0424a17a5c06a061b36efd1802d52298ba797dbe",
+        "duracao_s": 2.8028,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 21,
+      "symbol": "Sc",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=303s",
+      "inicio_s": 305.9056,
+      "fim_exclusivo_s": 308.7084,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S010.mp4",
+        "arquivo": "archive/libras/videos/S010.mp4",
+        "git_blob_sha": "7d0d23e4c8ffcfd34dafe3ce7e6878dfd45ab335",
+        "duracao_s": 2.8028,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 22,
+      "symbol": "Ti",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=310s",
+      "inicio_s": 311.9116,
+      "fim_exclusivo_s": 314.314,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S019.mp4",
+        "arquivo": "archive/libras/videos/S019.mp4",
+        "git_blob_sha": "84732b7a8b578d136c969cbedfeb97c5809ab1d1",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 23,
+      "symbol": "V",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=315s",
+      "inicio_s": 317.5172,
+      "fim_exclusivo_s": 319.1188,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S097.mp4",
+        "arquivo": "archive/libras/videos/S097.mp4",
+        "git_blob_sha": "1f3b0cc6d7249a33c2b740d37028511d6dee5ef1",
+        "duracao_s": 1.6016,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 24,
+      "symbol": "Cr",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=322s",
+      "inicio_s": 324.324,
+      "fim_exclusivo_s": 326.7264,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S112.mp4",
+        "arquivo": "archive/libras/videos/S112.mp4",
+        "git_blob_sha": "ca206607aee52919406dae0eadeaef1e7fea7723",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 25,
+      "symbol": "Mn",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=328s",
+      "inicio_s": 329.9296,
+      "fim_exclusivo_s": 332.332,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S064.mp4",
+        "arquivo": "archive/libras/videos/S064.mp4",
+        "git_blob_sha": "2e2a7ab4430136158ded7661b963acad11860261",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 26,
+      "symbol": "Fe",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=335s",
+      "inicio_s": 336.7364,
+      "fim_exclusivo_s": 339.9396,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S094.mp4",
+        "arquivo": "archive/libras/videos/S094.mp4",
+        "git_blob_sha": "453bda62241e5c6e3596b68b8d78ee10340b1618",
+        "duracao_s": 3.2032,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 27,
+      "symbol": "Co",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=354s",
+      "inicio_s": 355.5552,
+      "fim_exclusivo_s": 357.5572,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S005.mp4",
+        "arquivo": "archive/libras/videos/S005.mp4",
+        "git_blob_sha": "6bcb0a71af12007bf89a49aa6b79f44a82421dfb",
+        "duracao_s": 2.002,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 28,
+      "symbol": "Ni",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=360s",
+      "inicio_s": 363.1628,
+      "fim_exclusivo_s": 365.5652,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S025.mp4",
+        "arquivo": "archive/libras/videos/S025.mp4",
+        "git_blob_sha": "cec4fdadccf4836e671e7c95ef43ab347c06294b",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 29,
+      "symbol": "Cu",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=367s",
+      "inicio_s": 369.1688,
+      "fim_exclusivo_s": 371.9716,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S007.mp4",
+        "arquivo": "archive/libras/videos/S007.mp4",
+        "git_blob_sha": "db544c4b39a40bc36a09eb46fb9e7ae224bda5d2",
+        "duracao_s": 2.8028,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 30,
+      "symbol": "Zn",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=387s",
+      "inicio_s": 389.9896,
+      "fim_exclusivo_s": 393.1928,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S037.mp4",
+        "arquivo": "archive/libras/videos/S037.mp4",
+        "git_blob_sha": "187b18dd7dc01ff06daba79871feabea7ec0739d",
+        "duracao_s": 3.2032,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 31,
+      "symbol": "Ga",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=395s",
+      "inicio_s": 397.1968,
+      "fim_exclusivo_s": 400.4,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S039.mp4",
+        "arquivo": "public/libras/videos/S039.mp4",
+        "git_blob_sha": "a09abb1ccfe2d93b4ade9c498cd1d7af76805cb1",
+        "duracao_s": 3.2032,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 32,
+      "symbol": "Ge",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=401s",
+      "inicio_s": 404.0036,
+      "fim_exclusivo_s": 407.6072,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S055.mp4",
+        "arquivo": "public/libras/videos/S055.mp4",
+        "git_blob_sha": "17b28efefe5ee0f1bf61016393b2693f7fdc94f3",
+        "duracao_s": 3.6036,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 33,
+      "symbol": "As",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=409s",
+      "inicio_s": 410.41,
+      "fim_exclusivo_s": 414.0136,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S068.mp4",
+        "arquivo": "public/libras/videos/S068.mp4",
+        "git_blob_sha": "c9b3a189cbdd21fb52eae0f3d9ed95ea0126120d",
+        "duracao_s": 3.6036,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 34,
+      "symbol": "Se",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=416s",
+      "inicio_s": 418.418,
+      "fim_exclusivo_s": 422.0216,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S082.mp4",
+        "arquivo": "public/libras/videos/S082.mp4",
+        "git_blob_sha": "f4f6e9ad003ea1f95d56f12c503bb26d1069d9d7",
+        "duracao_s": 3.6036,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 35,
+      "symbol": "Br",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=423s",
+      "inicio_s": 425.6252,
+      "fim_exclusivo_s": 429.6292,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S032.mp4",
+        "arquivo": "public/libras/videos/S032.mp4",
+        "git_blob_sha": "7f92c290cf5caf8b76d4e9b410f484f0a48fd20b",
+        "duracao_s": 4.004,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 36,
+      "symbol": "Kr",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=430s",
+      "inicio_s": 433.2328,
+      "fim_exclusivo_s": 437.6372,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S063.mp4",
+        "arquivo": "public/libras/videos/S063.mp4",
+        "git_blob_sha": "f04f8f3e8ddf584bd2db712f9993f553653b4307",
+        "duracao_s": 4.4044,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 37,
+      "symbol": "Rb",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=439s",
+      "inicio_s": 441.107333,
+      "fim_exclusivo_s": 444.310533,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S060.mp4",
+        "arquivo": "public/libras/videos/S060.mp4",
+        "git_blob_sha": "cb21dfd483345957e35b22a3e58c0521f90a83e9",
+        "duracao_s": 3.2032,
+        "estado_original": "Recorte aprovado pelo usuário; validação linguística pendente"
+      }
+    },
+    {
+      "z": 38,
+      "symbol": "Sr",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=446s",
+      "inicio_s": 448.0476,
+      "fim_exclusivo_s": 451.6512,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S084.mp4",
+        "arquivo": "public/libras/videos/S084.mp4",
+        "git_blob_sha": "2484f3df4dc0c43cce316f110d4eaa13b79bf7e8",
+        "duracao_s": 3.6036,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 39,
+      "symbol": "Y",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=453s",
+      "inicio_s": 455.6552,
+      "fim_exclusivo_s": 458.0576,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S045.mp4",
+        "arquivo": "archive/libras/videos/S045.mp4",
+        "git_blob_sha": "655bb3c3b732a0000f127feb890c9dc00a8103d3",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 40,
+      "symbol": "Zr",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=460s",
+      "inicio_s": 461.6612,
+      "fim_exclusivo_s": 465.6652,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S103.mp4",
+        "arquivo": "archive/libras/videos/S103.mp4",
+        "git_blob_sha": "3ede52c87fd0135351b067f0e61530cdac12b7bf",
+        "duracao_s": 4.004,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 41,
+      "symbol": "Nb",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=467s",
+      "inicio_s": 469.2688,
+      "fim_exclusivo_s": 472.472,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S050.mp4",
+        "arquivo": "archive/libras/videos/S050.mp4",
+        "git_blob_sha": "b6d44eacb413787c074423c2043a1b33b1e16d15",
+        "duracao_s": 3.2032,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 42,
+      "symbol": "Mo",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=473s",
+      "inicio_s": 475.2748,
+      "fim_exclusivo_s": 478.0776,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S001.mp4",
+        "arquivo": "archive/libras/videos/S001.mp4",
+        "git_blob_sha": "8b574cab6cbcdfb79187dfa28aded0190f54d17f",
+        "duracao_s": 2.8028,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 43,
+      "symbol": "Tc",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=479s",
+      "inicio_s": 481.6812,
+      "fim_exclusivo_s": 484.8844,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S028.mp4",
+        "arquivo": "archive/libras/videos/S028.mp4",
+        "git_blob_sha": "b774f95272145ded67c5260e6d8d575c5a217227",
+        "duracao_s": 3.2032,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 44,
+      "symbol": "Ru",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=486s",
+      "inicio_s": 488.0876,
+      "fim_exclusivo_s": 491.6912,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S076.mp4",
+        "arquivo": "archive/libras/videos/S076.mp4",
+        "git_blob_sha": "f7ebb9b154d721c4b7cdb28b5cb7f63d0773cf76",
+        "duracao_s": 3.6036,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 45,
+      "symbol": "Rh",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=493s",
+      "inicio_s": 495.2948,
+      "fim_exclusivo_s": 499.2988,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S109.mp4",
+        "arquivo": "archive/libras/videos/S109.mp4",
+        "git_blob_sha": "23c9505b4720abfcde2a892bfb9946ec5b56108a",
+        "duracao_s": 4.004,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 46,
+      "symbol": "Pd",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=501s",
+      "inicio_s": 503.7032,
+      "fim_exclusivo_s": 507.7072,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S057.mp4",
+        "arquivo": "archive/libras/videos/S057.mp4",
+        "git_blob_sha": "133cb015f582dce3d9dab88345f47873dbae4135",
+        "duracao_s": 4.004,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 47,
+      "symbol": "Ag",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=511s",
+      "inicio_s": 512.9124,
+      "fim_exclusivo_s": 516.516,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S110.mp4",
+        "arquivo": "archive/libras/videos/S110.mp4",
+        "git_blob_sha": "e2ea3848ef8d30cec685b21b8e8ef2cb99a44e41",
+        "duracao_s": 3.6036,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 48,
+      "symbol": "Cd",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=533s",
+      "inicio_s": 534.534,
+      "fim_exclusivo_s": 538.1376,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S053.mp4",
+        "arquivo": "archive/libras/videos/S053.mp4",
+        "git_blob_sha": "3a3474c21bfb879b261340bde4e482bfcba4152e",
+        "duracao_s": 3.6036,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 49,
+      "symbol": "In",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=539s",
+      "inicio_s": 540.9404,
+      "fim_exclusivo_s": 544.1436,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S107.mp4",
+        "arquivo": "public/libras/videos/S107.mp4",
+        "git_blob_sha": "78b5003abd69922772f334a6978a73d088fd077b",
+        "duracao_s": 3.2032,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 50,
+      "symbol": "Sn",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=545s",
+      "inicio_s": 549.7492,
+      "fim_exclusivo_s": 554.1536,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S073.mp4",
+        "arquivo": "public/libras/videos/S073.mp4",
+        "git_blob_sha": "cae35f1301b06769c409d10bb773fde3c616c6ef",
+        "duracao_s": 4.4044,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 51,
+      "symbol": "Sb",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=555s",
+      "inicio_s": 556.9564,
+      "fim_exclusivo_s": 560.56,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S051.mp4",
+        "arquivo": "public/libras/videos/S051.mp4",
+        "git_blob_sha": "f3f0bbb7c18cf3e5744c86524bed414e2149a4f9",
+        "duracao_s": 3.6036,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 52,
+      "symbol": "Te",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=562s",
+      "inicio_s": 563.3628,
+      "fim_exclusivo_s": 566.9664,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S018.mp4",
+        "arquivo": "public/libras/videos/S018.mp4",
+        "git_blob_sha": "883b9392873aec3087aa0837d21677c150e87202",
+        "duracao_s": 3.6036,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 53,
+      "symbol": "I",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=568s",
+      "inicio_s": 570.9704,
+      "fim_exclusivo_s": 572.9724,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S081.mp4",
+        "arquivo": "public/libras/videos/S081.mp4",
+        "git_blob_sha": "fbe842afccc835c47a52f5b7a6d54cf55a60ff32",
+        "duracao_s": 2.002,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 54,
+      "symbol": "Xe",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=573s",
+      "inicio_s": 575.3748,
+      "fim_exclusivo_s": 578.578,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S061.mp4",
+        "arquivo": "public/libras/videos/S061.mp4",
+        "git_blob_sha": "efa479626d5d6718a8a279f10d3b589cab9ee153",
+        "duracao_s": 3.2032,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 55,
+      "symbol": "Cs",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=579s",
+      "inicio_s": 581.013767,
+      "fim_exclusivo_s": 584.050133,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S026.mp4",
+        "arquivo": "public/libras/videos/S026.mp4",
+        "git_blob_sha": "38f6caa0d6c014e6c1c9b599b6854c577858e84e",
+        "duracao_s": 3.036367,
+        "estado_original": "Recorte aprovado pelo usuário; validação linguística pendente"
+      }
+    },
+    {
+      "z": 56,
+      "symbol": "Ba",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=586s",
+      "inicio_s": 586.9864,
+      "fim_exclusivo_s": 589.7892,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S088.mp4",
+        "arquivo": "public/libras/videos/S088.mp4",
+        "git_blob_sha": "a06238ca25d88f84545c45af99ace2b9e34d6f59",
+        "duracao_s": 2.8028,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 57,
+      "symbol": "La",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=593s",
+      "inicio_s": 594.1936,
+      "fim_exclusivo_s": 596.596,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S080.mp4",
+        "arquivo": "archive/libras/videos/S080.mp4",
+        "git_blob_sha": "ac71e2eec0e3af9995230e526ad5b3b2647b1ed8",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 58,
+      "symbol": "Ce",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=599s",
+      "inicio_s": 601.4008,
+      "fim_exclusivo_s": 604.2036,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S086.mp4",
+        "arquivo": "archive/libras/videos/S086.mp4",
+        "git_blob_sha": "05abf5e87e22583590a2c25d5fd12ab0f89c1703",
+        "duracao_s": 2.8028,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 59,
+      "symbol": "Pr",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=605s",
+      "inicio_s": 607.4068,
+      "fim_exclusivo_s": 611.8112,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S085.mp4",
+        "arquivo": "archive/libras/videos/S085.mp4",
+        "git_blob_sha": "5484ed1bd3619651f598e00ef7071c95724a00ec",
+        "duracao_s": 4.4044,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 60,
+      "symbol": "Nd",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=613s",
+      "inicio_s": 614.614,
+      "fim_exclusivo_s": 618.618,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S072.mp4",
+        "arquivo": "archive/libras/videos/S072.mp4",
+        "git_blob_sha": "6cbdab22967befaff5e0c05a03d9473f5c0d5e78",
+        "duracao_s": 4.004,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 61,
+      "symbol": "Pm",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=620s",
+      "inicio_s": 621.0204,
+      "fim_exclusivo_s": 624.624,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S095.mp4",
+        "arquivo": "archive/libras/videos/S095.mp4",
+        "git_blob_sha": "0ce488797e683cbc298acbf43b2ede9d21078d53",
+        "duracao_s": 3.6036,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 62,
+      "symbol": "Sm",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=626s",
+      "inicio_s": 627.8272,
+      "fim_exclusivo_s": 630.2296,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S048.mp4",
+        "arquivo": "archive/libras/videos/S048.mp4",
+        "git_blob_sha": "358887bc0a84d6f265d42957398ae82419e7863e",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 63,
+      "symbol": "Eu",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=633s",
+      "inicio_s": 635.0344,
+      "fim_exclusivo_s": 637.0364,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S054.mp4",
+        "arquivo": "archive/libras/videos/S054.mp4",
+        "git_blob_sha": "c060e41b8b675c47e07d5d5658a4e65e9aa5cbde",
+        "duracao_s": 2.002,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 64,
+      "symbol": "Gd",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=638s",
+      "inicio_s": 639.8392,
+      "fim_exclusivo_s": 642.2416,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S049.mp4",
+        "arquivo": "archive/libras/videos/S049.mp4",
+        "git_blob_sha": "fb776aa305da7a5e69b0476e1df49ac0f5a5a4bc",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 65,
+      "symbol": "Tb",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=645s",
+      "inicio_s": 647.4468,
+      "fim_exclusivo_s": 650.2496,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S015.mp4",
+        "arquivo": "archive/libras/videos/S015.mp4",
+        "git_blob_sha": "de9b42e56fc5e5f2f76ee62947e789d3e59659df",
+        "duracao_s": 2.8028,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 66,
+      "symbol": "Dy",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=653s",
+      "inicio_s": 654.654,
+      "fim_exclusivo_s": 657.4568,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S098.mp4",
+        "arquivo": "archive/libras/videos/S098.mp4",
+        "git_blob_sha": "16ab379083fe1c458f1a958c79b7a8a672388f36",
+        "duracao_s": 2.8028,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 67,
+      "symbol": "Ho",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=662s",
+      "inicio_s": 662.662,
+      "fim_exclusivo_s": 665.0644,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S027.mp4",
+        "arquivo": "archive/libras/videos/S027.mp4",
+        "git_blob_sha": "fd9252f8a6995338244f5d8be1ae3ebe605a057c",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 68,
+      "symbol": "Er",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=668s",
+      "inicio_s": 669.4688,
+      "fim_exclusivo_s": 671.4708,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S066.mp4",
+        "arquivo": "archive/libras/videos/S066.mp4",
+        "git_blob_sha": "f6525ac57faed63131f58c7a72bf8558e4e03172",
+        "duracao_s": 2.002,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 69,
+      "symbol": "Tm",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=673s",
+      "inicio_s": 674.2736,
+      "fim_exclusivo_s": 676.2756,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S009.mp4",
+        "arquivo": "archive/libras/videos/S009.mp4",
+        "git_blob_sha": "ab2cedf414a19d24ed74238dddf0c6994a0d56ad",
+        "duracao_s": 2.002,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 70,
+      "symbol": "Yb",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=676s",
+      "inicio_s": 678.678,
+      "fim_exclusivo_s": 681.0804,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S065.mp4",
+        "arquivo": "archive/libras/videos/S065.mp4",
+        "git_blob_sha": "52e79f6868bc0752b39c4bac74bde7d2267aaf65",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 71,
+      "symbol": "Lu",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=684s",
+      "inicio_s": 687.0864,
+      "fim_exclusivo_s": 689.0884,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S104.mp4",
+        "arquivo": "archive/libras/videos/S104.mp4",
+        "git_blob_sha": "fe9023951dfd32e5c79a1ad951299578240ccda7",
+        "duracao_s": 2.002,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 72,
+      "symbol": "Hf",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=690s",
+      "inicio_s": 691.8912,
+      "fim_exclusivo_s": 694.694,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S083.mp4",
+        "arquivo": "archive/libras/videos/S083.mp4",
+        "git_blob_sha": "94d86597647d313fc770feddd2b23e821030eb17",
+        "duracao_s": 2.8028,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 73,
+      "symbol": "Ta",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=695s",
+      "inicio_s": 697.0964,
+      "fim_exclusivo_s": 699.4988,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S067.mp4",
+        "arquivo": "archive/libras/videos/S067.mp4",
+        "git_blob_sha": "c3f2fe67d56a4d65fbeb43545f2f3897714764a4",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 74,
+      "symbol": "W",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=701s",
+      "inicio_s": 702.702,
+      "fim_exclusivo_s": 704.3036,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S099.mp4",
+        "arquivo": "archive/libras/videos/S099.mp4",
+        "git_blob_sha": "9489d3ae8e37bd26f8965d4ed37f7bbe51b9ffba",
+        "duracao_s": 1.6016,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 75,
+      "symbol": "Re",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=707s",
+      "inicio_s": 709.5088,
+      "fim_exclusivo_s": 711.5108,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S062.mp4",
+        "arquivo": "archive/libras/videos/S062.mp4",
+        "git_blob_sha": "4684683192eab2f1fcd27981e4044759a90b9bfe",
+        "duracao_s": 2.002,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 76,
+      "symbol": "Os",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=713s",
+      "inicio_s": 713.9132,
+      "fim_exclusivo_s": 715.9152,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S016.mp4",
+        "arquivo": "archive/libras/videos/S016.mp4",
+        "git_blob_sha": "104c5bc357327f57ca3cd0347486b3c4e29ca498",
+        "duracao_s": 2.002,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 77,
+      "symbol": "Ir",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=719s",
+      "inicio_s": 721.1204,
+      "fim_exclusivo_s": 723.1224,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S087.mp4",
+        "arquivo": "archive/libras/videos/S087.mp4",
+        "git_blob_sha": "1c6bfb2e78a7547977c6dd353bd04997fdee145b",
+        "duracao_s": 2.002,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 78,
+      "symbol": "Pt",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=727s",
+      "inicio_s": 728.728,
+      "fim_exclusivo_s": 731.1304,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S102.mp4",
+        "arquivo": "archive/libras/videos/S102.mp4",
+        "git_blob_sha": "c1e3093b109ce9adb84714a4f97bcf3620156a3c",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 79,
+      "symbol": "Au",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=733s",
+      "inicio_s": 735.1344,
+      "fim_exclusivo_s": 738.738,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S118.mp4",
+        "arquivo": "archive/libras/videos/S118.mp4",
+        "git_blob_sha": "767800e46d2381f617e90ab4d1a55cdc83dedb2d",
+        "duracao_s": 3.6036,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 80,
+      "symbol": "Hg",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=761s",
+      "inicio_s": 762.3616,
+      "fim_exclusivo_s": 765.5648,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S113.mp4",
+        "arquivo": "archive/libras/videos/S113.mp4",
+        "git_blob_sha": "1915d6b4a71391daf274584d981591b3a80c7393",
+        "duracao_s": 3.2032,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 81,
+      "symbol": "Tl",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=787s",
+      "inicio_s": 789.5888,
+      "fim_exclusivo_s": 791.5908,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S012.mp4",
+        "arquivo": "public/libras/videos/S012.mp4",
+        "git_blob_sha": "e9cc681bd754622bb81c44dc1dc78ec50d2b6931",
+        "duracao_s": 2.002,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 82,
+      "symbol": "Pb",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=793s",
+      "inicio_s": 794.3936,
+      "fim_exclusivo_s": 796.796,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S034.mp4",
+        "arquivo": "public/libras/videos/S034.mp4",
+        "git_blob_sha": "7433b49865137ae3d68e98936bc552f569cecd5f",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 83,
+      "symbol": "Bi",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=800s",
+      "inicio_s": 803.6028,
+      "fim_exclusivo_s": 806.0052,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S035.mp4",
+        "arquivo": "public/libras/videos/S035.mp4",
+        "git_blob_sha": "5a8add703c42a11f3355f7adff19caf50a625828",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 84,
+      "symbol": "Po",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=809s",
+      "inicio_s": 811.2104,
+      "fim_exclusivo_s": 813.6128,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S024.mp4",
+        "arquivo": "public/libras/videos/S024.mp4",
+        "git_blob_sha": "2a0dce0d592809e5dd6316cc56a7484ab38d8f4c",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 85,
+      "symbol": "At",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=815s",
+      "inicio_s": 818.4176,
+      "fim_exclusivo_s": 820.82,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S117.mp4",
+        "arquivo": "public/libras/videos/S117.mp4",
+        "git_blob_sha": "cdd9f7780d7e38a72f6067b4bad8a8cd04d5dcbe",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 86,
+      "symbol": "Rn",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=822s",
+      "inicio_s": 824.824,
+      "fim_exclusivo_s": 827.6268,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S074.mp4",
+        "arquivo": "public/libras/videos/S074.mp4",
+        "git_blob_sha": "17cf570f5b624ce9ff575e111b42892af9ca0d1a",
+        "duracao_s": 2.8028,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 87,
+      "symbol": "Fr",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=829s",
+      "inicio_s": 830.462967,
+      "fim_exclusivo_s": 832.898733,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S069.mp4",
+        "arquivo": "public/libras/videos/S069.mp4",
+        "git_blob_sha": "c9f3d6968c9dba3e8ff943ee1bdf7892cd0e1669",
+        "duracao_s": 2.435767,
+        "estado_original": "Recorte aprovado pelo usuário; validação linguística pendente"
+      }
+    },
+    {
+      "z": 88,
+      "symbol": "Ra",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=837s",
+      "inicio_s": 839.6388,
+      "fim_exclusivo_s": 842.0412,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S042.mp4",
+        "arquivo": "public/libras/videos/S042.mp4",
+        "git_blob_sha": "028ef996866cf5286791a2a68bbdb892c9217d26",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 89,
+      "symbol": "Ac",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=846s",
+      "inicio_s": 849.2484,
+      "fim_exclusivo_s": 851.6508,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S101.mp4",
+        "arquivo": "archive/libras/videos/S101.mp4",
+        "git_blob_sha": "203799d83a8795dfc5f41efaf9769066c2337397",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 90,
+      "symbol": "Th",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=855s",
+      "inicio_s": 858.0572,
+      "fim_exclusivo_s": 860.4596,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S006.mp4",
+        "arquivo": "archive/libras/videos/S006.mp4",
+        "git_blob_sha": "18e2c288975573aab0b9d8e884afe64059a386c0",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 91,
+      "symbol": "Pa",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=864s",
+      "inicio_s": 868.0672,
+      "fim_exclusivo_s": 870.4696,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S023.mp4",
+        "arquivo": "archive/libras/videos/S023.mp4",
+        "git_blob_sha": "856887b254905ced7c95a0ec0f5dee59a264015f",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 92,
+      "symbol": "U",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=873s",
+      "inicio_s": 876.0752,
+      "fim_exclusivo_s": 877.6768,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S093.mp4",
+        "arquivo": "archive/libras/videos/S093.mp4",
+        "git_blob_sha": "f7fb0b281e4f872e14c4e6c3787d1350c43a5adc",
+        "duracao_s": 1.6016,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 93,
+      "symbol": "Np",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=879s",
+      "inicio_s": 881.2804,
+      "fim_exclusivo_s": 883.6828,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S011.mp4",
+        "arquivo": "archive/libras/videos/S011.mp4",
+        "git_blob_sha": "bf0dd136fa451f49a82864263bbc7a362b0cdec0",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 94,
+      "symbol": "Pu",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=887s",
+      "inicio_s": 889.6888,
+      "fim_exclusivo_s": 892.0912,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S115.mp4",
+        "arquivo": "archive/libras/videos/S115.mp4",
+        "git_blob_sha": "81ac6cfca42dc09f5925e614d010123bbf0dedbd",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 95,
+      "symbol": "Am",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=896s",
+      "inicio_s": 898.0972,
+      "fim_exclusivo_s": 900.9,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S030.mp4",
+        "arquivo": "archive/libras/videos/S030.mp4",
+        "git_blob_sha": "64477afcf5dcd6f20f3ad7f7bbe373a1dac90076",
+        "duracao_s": 2.8028,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 96,
+      "symbol": "Cm",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=903s",
+      "inicio_s": 906.906,
+      "fim_exclusivo_s": 909.7088,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S105.mp4",
+        "arquivo": "archive/libras/videos/S105.mp4",
+        "git_blob_sha": "8b202a0d9ce755d0aeb3a74e8f2411d987e7c190",
+        "duracao_s": 2.8028,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 97,
+      "symbol": "Bk",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=913s",
+      "inicio_s": 915.7148,
+      "fim_exclusivo_s": 918.1172,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S106.mp4",
+        "arquivo": "archive/libras/videos/S106.mp4",
+        "git_blob_sha": "ce8bd2eb1bc047da681877237623d13ea2b5d883",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 98,
+      "symbol": "Cf",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=919s",
+      "inicio_s": 921.3204,
+      "fim_exclusivo_s": 923.7228,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S070.mp4",
+        "arquivo": "archive/libras/videos/S070.mp4",
+        "git_blob_sha": "d61589d11473ad09eb2ed45564af06fb34e231ae",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 99,
+      "symbol": "Es",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=925s",
+      "inicio_s": 926.5256,
+      "fim_exclusivo_s": 928.928,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S036.mp4",
+        "arquivo": "archive/libras/videos/S036.mp4",
+        "git_blob_sha": "9b4fe2124674ae952ead8f06545481faca05f40d",
+        "duracao_s": 2.4024,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 100,
+      "symbol": "Fm",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=933s",
+      "inicio_s": 935.7348,
+      "fim_exclusivo_s": 938.5376,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S033.mp4",
+        "arquivo": "archive/libras/videos/S033.mp4",
+        "git_blob_sha": "dee7b7ef6c1309e8b66f41d38bb6f947e1e52bb5",
+        "duracao_s": 2.8028,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 101,
+      "symbol": "Md",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=939s",
+      "inicio_s": 941.7408,
+      "fim_exclusivo_s": 944.944,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S014.mp4",
+        "arquivo": "archive/libras/videos/S014.mp4",
+        "git_blob_sha": "de2096d80ba6acd90833c222191d60e15b3ffa7a",
+        "duracao_s": 3.2032,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 102,
+      "symbol": "No",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=946s",
+      "inicio_s": 948.1472,
+      "fim_exclusivo_s": 950.95,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S040.mp4",
+        "arquivo": "archive/libras/videos/S040.mp4",
+        "git_blob_sha": "972794136cb717ddda5af1ac13a1a4682386ed11",
+        "duracao_s": 2.8028,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 103,
+      "symbol": "Lr",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=953s",
+      "inicio_s": 955.7548,
+      "fim_exclusivo_s": 958.958,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S078.mp4",
+        "arquivo": "archive/libras/videos/S078.mp4",
+        "git_blob_sha": "5ca381d2da9a4ecff0d745b086dd09106ca19397",
+        "duracao_s": 3.2032,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 104,
+      "symbol": "Rf",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=960s",
+      "inicio_s": 961.7608,
+      "fim_exclusivo_s": 964.5636,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S013.mp4",
+        "arquivo": "archive/libras/videos/S013.mp4",
+        "git_blob_sha": "ce460c874b2733825cb522c1c18101944ce781f5",
+        "duracao_s": 2.8028,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 105,
+      "symbol": "Db",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=967s",
+      "inicio_s": 970.5696,
+      "fim_exclusivo_s": 973.7728,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S100.mp4",
+        "arquivo": "archive/libras/videos/S100.mp4",
+        "git_blob_sha": "5468ec66029ccc510aa4f9ae0fb4382e8aabe9f6",
+        "duracao_s": 3.2032,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 106,
+      "symbol": "Sg",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=975s",
+      "inicio_s": 976.976,
+      "fim_exclusivo_s": 980.5796,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S056.mp4",
+        "arquivo": "archive/libras/videos/S056.mp4",
+        "git_blob_sha": "1f974be36d8f3e9a0ecab90f31594d328a0d9bcf",
+        "duracao_s": 3.6036,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 107,
+      "symbol": "Bh",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=981s",
+      "inicio_s": 983.7828,
+      "fim_exclusivo_s": 986.986,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S111.mp4",
+        "arquivo": "archive/libras/videos/S111.mp4",
+        "git_blob_sha": "66c24205188777be39d321d9bbcf81eeca4c3e1a",
+        "duracao_s": 3.2032,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 108,
+      "symbol": "Hs",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=990s",
+      "inicio_s": 992.1912,
+      "fim_exclusivo_s": 995.7948,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S114.mp4",
+        "arquivo": "archive/libras/videos/S114.mp4",
+        "git_blob_sha": "c5048a99c0df7bb705b424c9bb92a6ff3ace2af5",
+        "duracao_s": 3.6036,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 109,
+      "symbol": "Mt",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=997s",
+      "inicio_s": 998.998,
+      "fim_exclusivo_s": 1003.002,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S090.mp4",
+        "arquivo": "archive/libras/videos/S090.mp4",
+        "git_blob_sha": "8bee7236001728b975bdabe7307e81cbf83cf51a",
+        "duracao_s": 4.004,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 110,
+      "symbol": "Ds",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=1007s",
+      "inicio_s": 1009.4084,
+      "fim_exclusivo_s": 1012.6116,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S071.mp4",
+        "arquivo": "archive/libras/videos/S071.mp4",
+        "git_blob_sha": "529d14121d81c0445ae6653a42397e7db63e50cb",
+        "duracao_s": 3.2032,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 111,
+      "symbol": "Rg",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=1014s",
+      "inicio_s": 1016.2152,
+      "fim_exclusivo_s": 1019.8188,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S003.mp4",
+        "arquivo": "archive/libras/videos/S003.mp4",
+        "git_blob_sha": "ea4575b3c3f245f51700e3522b8c991a14260700",
+        "duracao_s": 3.6036,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 112,
+      "symbol": "Cn",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=1021s",
+      "inicio_s": 1023.4224,
+      "fim_exclusivo_s": 1027.026,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/archive/libras/videos/S091.mp4",
+        "arquivo": "archive/libras/videos/S091.mp4",
+        "git_blob_sha": "29ec35b15764b6b0b71bc47f09d76c32b3167494",
+        "duracao_s": 3.6036,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 113,
+      "symbol": "Nh",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=1030s",
+      "inicio_s": 1032.2312,
+      "fim_exclusivo_s": 1036.6356,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S008.mp4",
+        "arquivo": "public/libras/videos/S008.mp4",
+        "git_blob_sha": "cfbacb976b82a94db72b80aeb4f7c8299865bf18",
+        "duracao_s": 4.4044,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 114,
+      "symbol": "Fl",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=1038s",
+      "inicio_s": 1039.8388,
+      "fim_exclusivo_s": 1043.042,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S096.mp4",
+        "arquivo": "public/libras/videos/S096.mp4",
+        "git_blob_sha": "2af515cb378990f742bf3ad503bc7952e85c0501",
+        "duracao_s": 3.2032,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 115,
+      "symbol": "Mc",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=1046s",
+      "inicio_s": 1049.4484,
+      "fim_exclusivo_s": 1052.6516,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S029.mp4",
+        "arquivo": "public/libras/videos/S029.mp4",
+        "git_blob_sha": "4024188b81778e04c410e26ebfc95c520ec038bd",
+        "duracao_s": 3.2032,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 116,
+      "symbol": "Lv",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=1055s",
+      "inicio_s": 1058.2572,
+      "fim_exclusivo_s": 1061.4604,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S047.mp4",
+        "arquivo": "public/libras/videos/S047.mp4",
+        "git_blob_sha": "5af20edc2c2ea044f9849db4df1af2151c0a415f",
+        "duracao_s": 3.2032,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 117,
+      "symbol": "Ts",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=1063s",
+      "inicio_s": 1065.4644,
+      "fim_exclusivo_s": 1069.4684,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S004.mp4",
+        "arquivo": "public/libras/videos/S004.mp4",
+        "git_blob_sha": "bb0bd3b21e3a048ac6ba357464ac6f5eee5aaea0",
+        "duracao_s": 4.004,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    },
+    {
+      "z": 118,
+      "symbol": "Og",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=1073s",
+      "inicio_s": 1075.074,
+      "fim_exclusivo_s": 1078.2772,
+      "status": "recorte_existente_referenciado; autorização de reutilização e revisão linguística pendentes",
+      "recorte": {
+        "url": "https://raw.githubusercontent.com/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/public/libras/videos/S021.mp4",
+        "arquivo": "public/libras/videos/S021.mp4",
+        "git_blob_sha": "85d25f54f551def94143b41242b8e080b9c91a34",
+        "duracao_s": 3.2032,
+        "estado_original": "Candidato a recorte; revisar limites e composição linguística"
+      }
+    }
+  ],
+  "player_incorporado": "Reprodutor HTML5 nativo com recortes existentes do Raízes da Matéria referenciados no commit fixo, sem duplicação dos arquivos no Cordel. Autorização de reutilização e validação linguística pendentes.",
+  "repositorio_recortes": "https://github.com/quimicaifbacampusvca/raizes-da-materia/tree/2f2e817ba21c81158cd101563d91eee330bc62cd",
+  "recortes_ativos_acervo": 50,
+  "recortes_arquivados_acervo": 68
+}
