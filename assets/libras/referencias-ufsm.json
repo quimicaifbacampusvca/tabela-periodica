@@ -1,0 +1,951 @@
+{
+  "projeto": "Projeto Tabela Periódica em Libras (UFSM)",
+  "origem_indice": "Raízes da Matéria, acervo de pesquisa, commit 2f2e817ba21c81158cd101563d91eee330bc62cd",
+  "videos_publicados_no_cordel": false,
+  "elementos": [
+    {
+      "z": 1,
+      "symbol": "H",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=1s",
+      "inicio_s": 3.536867,
+      "fim_exclusivo_s": 6.539867,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 2,
+      "symbol": "He",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=27s",
+      "inicio_s": 29.6296,
+      "fim_exclusivo_s": 31.6316,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 3,
+      "symbol": "Li",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=32s",
+      "inicio_s": 35.068367,
+      "fim_exclusivo_s": 37.2372,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 4,
+      "symbol": "Be",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=56s",
+      "inicio_s": 58.4584,
+      "fim_exclusivo_s": 60.4604,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 5,
+      "symbol": "B",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=62s",
+      "inicio_s": 63.2632,
+      "fim_exclusivo_s": 64.4644,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 6,
+      "symbol": "C",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=66s",
+      "inicio_s": 68.068,
+      "fim_exclusivo_s": 70.07,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 7,
+      "symbol": "N",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=91s",
+      "inicio_s": 93.6936,
+      "fim_exclusivo_s": 96.096,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 8,
+      "symbol": "O",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=121s",
+      "inicio_s": 123.3232,
+      "fim_exclusivo_s": 125.7256,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 9,
+      "symbol": "F",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=145s",
+      "inicio_s": 147.3472,
+      "fim_exclusivo_s": 149.7496,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 10,
+      "symbol": "Ne",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=183s",
+      "inicio_s": 184.184,
+      "fim_exclusivo_s": 186.186,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 11,
+      "symbol": "Na",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=187s",
+      "inicio_s": 188.6885,
+      "fim_exclusivo_s": 191.0909,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 12,
+      "symbol": "Mg",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=192s",
+      "inicio_s": 194.194,
+      "fim_exclusivo_s": 196.5964,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 13,
+      "symbol": "Al",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=197s",
+      "inicio_s": 199.7996,
+      "fim_exclusivo_s": 202.202,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 14,
+      "symbol": "Si",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=222s",
+      "inicio_s": 224.224,
+      "fim_exclusivo_s": 227.0268,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 15,
+      "symbol": "P",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=243s",
+      "inicio_s": 245.0448,
+      "fim_exclusivo_s": 247.8476,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 16,
+      "symbol": "S",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=262s",
+      "inicio_s": 263.8636,
+      "fim_exclusivo_s": 265.4652,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 17,
+      "symbol": "Cl",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=268s",
+      "inicio_s": 269.8696,
+      "fim_exclusivo_s": 271.8716,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 18,
+      "symbol": "Ar",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=273s",
+      "inicio_s": 275.4752,
+      "fim_exclusivo_s": 277.8776,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 19,
+      "symbol": "K",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=279s",
+      "inicio_s": 279.112167,
+      "fim_exclusivo_s": 281.014067,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 20,
+      "symbol": "Ca",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=282s",
+      "inicio_s": 283.8836,
+      "fim_exclusivo_s": 286.6864,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 21,
+      "symbol": "Sc",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=303s",
+      "inicio_s": 305.9056,
+      "fim_exclusivo_s": 308.7084,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 22,
+      "symbol": "Ti",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=310s",
+      "inicio_s": 311.9116,
+      "fim_exclusivo_s": 314.314,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 23,
+      "symbol": "V",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=315s",
+      "inicio_s": 317.5172,
+      "fim_exclusivo_s": 319.1188,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 24,
+      "symbol": "Cr",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=322s",
+      "inicio_s": 324.324,
+      "fim_exclusivo_s": 326.7264,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 25,
+      "symbol": "Mn",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=328s",
+      "inicio_s": 329.9296,
+      "fim_exclusivo_s": 332.332,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 26,
+      "symbol": "Fe",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=335s",
+      "inicio_s": 336.7364,
+      "fim_exclusivo_s": 339.9396,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 27,
+      "symbol": "Co",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=354s",
+      "inicio_s": 355.5552,
+      "fim_exclusivo_s": 357.5572,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 28,
+      "symbol": "Ni",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=360s",
+      "inicio_s": 363.1628,
+      "fim_exclusivo_s": 365.5652,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 29,
+      "symbol": "Cu",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=367s",
+      "inicio_s": 369.1688,
+      "fim_exclusivo_s": 371.9716,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 30,
+      "symbol": "Zn",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=387s",
+      "inicio_s": 389.9896,
+      "fim_exclusivo_s": 393.1928,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 31,
+      "symbol": "Ga",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=395s",
+      "inicio_s": 397.1968,
+      "fim_exclusivo_s": 400.4,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 32,
+      "symbol": "Ge",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=401s",
+      "inicio_s": 404.0036,
+      "fim_exclusivo_s": 407.6072,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 33,
+      "symbol": "As",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=409s",
+      "inicio_s": 410.41,
+      "fim_exclusivo_s": 414.0136,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 34,
+      "symbol": "Se",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=416s",
+      "inicio_s": 418.418,
+      "fim_exclusivo_s": 422.0216,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 35,
+      "symbol": "Br",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=423s",
+      "inicio_s": 425.6252,
+      "fim_exclusivo_s": 429.6292,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 36,
+      "symbol": "Kr",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=430s",
+      "inicio_s": 433.2328,
+      "fim_exclusivo_s": 437.6372,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 37,
+      "symbol": "Rb",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=439s",
+      "inicio_s": 441.107333,
+      "fim_exclusivo_s": 444.310533,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 38,
+      "symbol": "Sr",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=446s",
+      "inicio_s": 448.0476,
+      "fim_exclusivo_s": 451.6512,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 39,
+      "symbol": "Y",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=453s",
+      "inicio_s": 455.6552,
+      "fim_exclusivo_s": 458.0576,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 40,
+      "symbol": "Zr",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=460s",
+      "inicio_s": 461.6612,
+      "fim_exclusivo_s": 465.6652,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 41,
+      "symbol": "Nb",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=467s",
+      "inicio_s": 469.2688,
+      "fim_exclusivo_s": 472.472,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 42,
+      "symbol": "Mo",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=473s",
+      "inicio_s": 475.2748,
+      "fim_exclusivo_s": 478.0776,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 43,
+      "symbol": "Tc",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=479s",
+      "inicio_s": 481.6812,
+      "fim_exclusivo_s": 484.8844,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 44,
+      "symbol": "Ru",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=486s",
+      "inicio_s": 488.0876,
+      "fim_exclusivo_s": 491.6912,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 45,
+      "symbol": "Rh",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=493s",
+      "inicio_s": 495.2948,
+      "fim_exclusivo_s": 499.2988,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 46,
+      "symbol": "Pd",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=501s",
+      "inicio_s": 503.7032,
+      "fim_exclusivo_s": 507.7072,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 47,
+      "symbol": "Ag",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=511s",
+      "inicio_s": 512.9124,
+      "fim_exclusivo_s": 516.516,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 48,
+      "symbol": "Cd",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=533s",
+      "inicio_s": 534.534,
+      "fim_exclusivo_s": 538.1376,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 49,
+      "symbol": "In",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=539s",
+      "inicio_s": 540.9404,
+      "fim_exclusivo_s": 544.1436,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 50,
+      "symbol": "Sn",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=545s",
+      "inicio_s": 549.7492,
+      "fim_exclusivo_s": 554.1536,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 51,
+      "symbol": "Sb",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=555s",
+      "inicio_s": 556.9564,
+      "fim_exclusivo_s": 560.56,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 52,
+      "symbol": "Te",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=562s",
+      "inicio_s": 563.3628,
+      "fim_exclusivo_s": 566.9664,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 53,
+      "symbol": "I",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=568s",
+      "inicio_s": 570.9704,
+      "fim_exclusivo_s": 572.9724,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 54,
+      "symbol": "Xe",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=573s",
+      "inicio_s": 575.3748,
+      "fim_exclusivo_s": 578.578,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 55,
+      "symbol": "Cs",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=579s",
+      "inicio_s": 581.013767,
+      "fim_exclusivo_s": 584.050133,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 56,
+      "symbol": "Ba",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=586s",
+      "inicio_s": 586.9864,
+      "fim_exclusivo_s": 589.7892,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 57,
+      "symbol": "La",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=593s",
+      "inicio_s": 594.1936,
+      "fim_exclusivo_s": 596.596,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 58,
+      "symbol": "Ce",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=599s",
+      "inicio_s": 601.4008,
+      "fim_exclusivo_s": 604.2036,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 59,
+      "symbol": "Pr",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=605s",
+      "inicio_s": 607.4068,
+      "fim_exclusivo_s": 611.8112,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 60,
+      "symbol": "Nd",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=613s",
+      "inicio_s": 614.614,
+      "fim_exclusivo_s": 618.618,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 61,
+      "symbol": "Pm",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=620s",
+      "inicio_s": 621.0204,
+      "fim_exclusivo_s": 624.624,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 62,
+      "symbol": "Sm",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=626s",
+      "inicio_s": 627.8272,
+      "fim_exclusivo_s": 630.2296,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 63,
+      "symbol": "Eu",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=633s",
+      "inicio_s": 635.0344,
+      "fim_exclusivo_s": 637.0364,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 64,
+      "symbol": "Gd",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=638s",
+      "inicio_s": 639.8392,
+      "fim_exclusivo_s": 642.2416,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 65,
+      "symbol": "Tb",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=645s",
+      "inicio_s": 647.4468,
+      "fim_exclusivo_s": 650.2496,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 66,
+      "symbol": "Dy",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=653s",
+      "inicio_s": 654.654,
+      "fim_exclusivo_s": 657.4568,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 67,
+      "symbol": "Ho",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=662s",
+      "inicio_s": 662.662,
+      "fim_exclusivo_s": 665.0644,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 68,
+      "symbol": "Er",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=668s",
+      "inicio_s": 669.4688,
+      "fim_exclusivo_s": 671.4708,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 69,
+      "symbol": "Tm",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=673s",
+      "inicio_s": 674.2736,
+      "fim_exclusivo_s": 676.2756,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 70,
+      "symbol": "Yb",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=676s",
+      "inicio_s": 678.678,
+      "fim_exclusivo_s": 681.0804,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 71,
+      "symbol": "Lu",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=684s",
+      "inicio_s": 687.0864,
+      "fim_exclusivo_s": 689.0884,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 72,
+      "symbol": "Hf",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=690s",
+      "inicio_s": 691.8912,
+      "fim_exclusivo_s": 694.694,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 73,
+      "symbol": "Ta",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=695s",
+      "inicio_s": 697.0964,
+      "fim_exclusivo_s": 699.4988,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 74,
+      "symbol": "W",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=701s",
+      "inicio_s": 702.702,
+      "fim_exclusivo_s": 704.3036,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 75,
+      "symbol": "Re",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=707s",
+      "inicio_s": 709.5088,
+      "fim_exclusivo_s": 711.5108,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 76,
+      "symbol": "Os",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=713s",
+      "inicio_s": 713.9132,
+      "fim_exclusivo_s": 715.9152,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 77,
+      "symbol": "Ir",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=719s",
+      "inicio_s": 721.1204,
+      "fim_exclusivo_s": 723.1224,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 78,
+      "symbol": "Pt",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=727s",
+      "inicio_s": 728.728,
+      "fim_exclusivo_s": 731.1304,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 79,
+      "symbol": "Au",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=733s",
+      "inicio_s": 735.1344,
+      "fim_exclusivo_s": 738.738,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 80,
+      "symbol": "Hg",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=761s",
+      "inicio_s": 762.3616,
+      "fim_exclusivo_s": 765.5648,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 81,
+      "symbol": "Tl",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=787s",
+      "inicio_s": 789.5888,
+      "fim_exclusivo_s": 791.5908,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 82,
+      "symbol": "Pb",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=793s",
+      "inicio_s": 794.3936,
+      "fim_exclusivo_s": 796.796,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 83,
+      "symbol": "Bi",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=800s",
+      "inicio_s": 803.6028,
+      "fim_exclusivo_s": 806.0052,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 84,
+      "symbol": "Po",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=809s",
+      "inicio_s": 811.2104,
+      "fim_exclusivo_s": 813.6128,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 85,
+      "symbol": "At",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=815s",
+      "inicio_s": 818.4176,
+      "fim_exclusivo_s": 820.82,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 86,
+      "symbol": "Rn",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=822s",
+      "inicio_s": 824.824,
+      "fim_exclusivo_s": 827.6268,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 87,
+      "symbol": "Fr",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=829s",
+      "inicio_s": 830.462967,
+      "fim_exclusivo_s": 832.898733,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 88,
+      "symbol": "Ra",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=837s",
+      "inicio_s": 839.6388,
+      "fim_exclusivo_s": 842.0412,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 89,
+      "symbol": "Ac",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=846s",
+      "inicio_s": 849.2484,
+      "fim_exclusivo_s": 851.6508,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 90,
+      "symbol": "Th",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=855s",
+      "inicio_s": 858.0572,
+      "fim_exclusivo_s": 860.4596,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 91,
+      "symbol": "Pa",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=864s",
+      "inicio_s": 868.0672,
+      "fim_exclusivo_s": 870.4696,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 92,
+      "symbol": "U",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=873s",
+      "inicio_s": 876.0752,
+      "fim_exclusivo_s": 877.6768,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 93,
+      "symbol": "Np",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=879s",
+      "inicio_s": 881.2804,
+      "fim_exclusivo_s": 883.6828,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 94,
+      "symbol": "Pu",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=887s",
+      "inicio_s": 889.6888,
+      "fim_exclusivo_s": 892.0912,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 95,
+      "symbol": "Am",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=896s",
+      "inicio_s": 898.0972,
+      "fim_exclusivo_s": 900.9,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 96,
+      "symbol": "Cm",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=903s",
+      "inicio_s": 906.906,
+      "fim_exclusivo_s": 909.7088,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 97,
+      "symbol": "Bk",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=913s",
+      "inicio_s": 915.7148,
+      "fim_exclusivo_s": 918.1172,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 98,
+      "symbol": "Cf",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=919s",
+      "inicio_s": 921.3204,
+      "fim_exclusivo_s": 923.7228,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 99,
+      "symbol": "Es",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=925s",
+      "inicio_s": 926.5256,
+      "fim_exclusivo_s": 928.928,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 100,
+      "symbol": "Fm",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=933s",
+      "inicio_s": 935.7348,
+      "fim_exclusivo_s": 938.5376,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 101,
+      "symbol": "Md",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=939s",
+      "inicio_s": 941.7408,
+      "fim_exclusivo_s": 944.944,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 102,
+      "symbol": "No",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=946s",
+      "inicio_s": 948.1472,
+      "fim_exclusivo_s": 950.95,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 103,
+      "symbol": "Lr",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=953s",
+      "inicio_s": 955.7548,
+      "fim_exclusivo_s": 958.958,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 104,
+      "symbol": "Rf",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=960s",
+      "inicio_s": 961.7608,
+      "fim_exclusivo_s": 964.5636,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 105,
+      "symbol": "Db",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=967s",
+      "inicio_s": 970.5696,
+      "fim_exclusivo_s": 973.7728,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 106,
+      "symbol": "Sg",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=975s",
+      "inicio_s": 976.976,
+      "fim_exclusivo_s": 980.5796,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 107,
+      "symbol": "Bh",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=981s",
+      "inicio_s": 983.7828,
+      "fim_exclusivo_s": 986.986,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 108,
+      "symbol": "Hs",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=990s",
+      "inicio_s": 992.1912,
+      "fim_exclusivo_s": 995.7948,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 109,
+      "symbol": "Mt",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=997s",
+      "inicio_s": 998.998,
+      "fim_exclusivo_s": 1003.002,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 110,
+      "symbol": "Ds",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=1007s",
+      "inicio_s": 1009.4084,
+      "fim_exclusivo_s": 1012.6116,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 111,
+      "symbol": "Rg",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=1014s",
+      "inicio_s": 1016.2152,
+      "fim_exclusivo_s": 1019.8188,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 112,
+      "symbol": "Cn",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=1021s",
+      "inicio_s": 1023.4224,
+      "fim_exclusivo_s": 1027.026,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 113,
+      "symbol": "Nh",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=1030s",
+      "inicio_s": 1032.2312,
+      "fim_exclusivo_s": 1036.6356,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 114,
+      "symbol": "Fl",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=1038s",
+      "inicio_s": 1039.8388,
+      "fim_exclusivo_s": 1043.042,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 115,
+      "symbol": "Mc",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=1046s",
+      "inicio_s": 1049.4484,
+      "fim_exclusivo_s": 1052.6516,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 116,
+      "symbol": "Lv",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=1055s",
+      "inicio_s": 1058.2572,
+      "fim_exclusivo_s": 1061.4604,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 117,
+      "symbol": "Ts",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=1063s",
+      "inicio_s": 1065.4644,
+      "fim_exclusivo_s": 1069.4684,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    },
+    {
+      "z": 118,
+      "symbol": "Og",
+      "url": "https://www.youtube.com/watch?v=5fJk5y7ufbA&t=1073s",
+      "inicio_s": 1075.074,
+      "fim_exclusivo_s": 1078.2772,
+      "status": "referencia_original; autorização de redistribuição e revisão linguística pendentes"
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+/* Seção 04 — acervo visual e Libras. A folha A4 permanece independente. */
+.ep-libras-language {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.4rem 0 2rem;
+  align-items: start;
+}
+.ep-libras-panel,
+.ep-libras-art {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  min-width: 0;
+}
+.ep-libras-panel {
+  border-top: 3px solid var(--element-color, var(--accent));
+  padding: clamp(.9rem, 2.4vw, 1.4rem);
+}
+.ep-libras-section h3,
+.home-libras-section h2 { margin: .25rem 0 .7rem; }
+.ep-libras-panel .ep-kicker,
+.ep-libras-gallery-heading .ep-kicker { margin: 0; }
+.ep-libras-panel > p:not(.ep-kicker),
+.ep-libras-gallery-heading > p:not(.ep-kicker) {
+  font-size: .85rem;
+  line-height: 1.65;
+}
+.ep-libras-letters {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  justify-content: center;
+  gap: .55rem;
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+.ep-letter {
+  flex: 0 1 8.5rem;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-width: 0;
+  border: 1px solid var(--line);
+  padding: .5rem;
+  background: var(--paper);
+  text-align: center;
+  box-sizing: border-box;
+}
+.ep-letter-order {
+  justify-self: start;
+  font-size: .68rem;
+  color: var(--muted);
+  line-height: 1;
+}
+.ep-letter img {
+  width: 100%;
+  height: clamp(100px, 15vw, 168px);
+  object-fit: contain;
+  background: #fff;
+  padding: .15rem;
+  border-radius: 2px;
+  box-sizing: border-box;
+}
+.ep-letter strong {
+  display: block;
+  font: 700 1.55rem/1.2 CordelSerif, Georgia, serif;
+  margin-top: .25rem;
+}
+.ep-libras-note,
+.ep-libras-panel .ep-libras-note {
+  font-size: .76rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.ep-libras-source { border-top: 1px solid var(--line); margin-top: .7rem; }
+.ep-libras-source summary {
+  font-size: .82rem;
+  font-weight: 650;
+  padding-top: .4rem;
+}
+.ep-libras-source p { font-size: .8rem; line-height: 1.6; overflow-wrap: anywhere; }
+.ep-libras-video-icon {
+  display: grid;
+  place-items: center;
+  background: var(--soft);
+  min-height: 85px;
+  margin: .75rem 0;
+  border: 1px solid var(--line);
+}
+.ep-libras-video-icon span {
+  display: grid;
+  place-items: center;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  padding-left: 2px;
+  font-size: 1.2rem;
+  color: var(--ink);
+}
+.ep-libras-video-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  padding: .65rem .85rem;
+  min-height: 44px;
+  box-sizing: border-box;
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  background: var(--paper);
+  text-decoration: none;
+  font-weight: 650;
+  font-size: .85rem;
+}
+.ep-libras-video-link:hover { background: var(--soft); }
+.ep-libras-gallery-heading { margin: 2rem 0 1rem; }
+.ep-libras-research {
+  border-left: 3px solid var(--element-color, var(--accent));
+  padding: .65rem .85rem;
+  background: var(--soft);
+}
+.ep-libras-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.ep-libras-art {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+.ep-libras-image {
+  padding: .85rem;
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+  aspect-ratio: 640 / 427;
+  display: grid;
+  place-items: center;
+}
+.ep-libras-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  max-height: 100%;
+}
+.ep-libras-art figcaption {
+  padding: .85rem;
+  flex: 1;
+}
+.ep-libras-tag {
+  display: inline-block;
+  color: var(--ink);
+  font-size: .69rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  border-bottom: 2px solid var(--element-color, var(--accent));
+  padding-bottom: .25rem;
+}
+.ep-libras-art figcaption p {
+  margin: .65rem 0 0;
+  font-size: .85rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.ep-libras-art figcaption small { display: block; margin-top: .6rem; }
+.ep-libras-section > .ep-libras-note { margin-top: .85rem; }
+
+.home-libras-section {
+  border-block: 2px solid var(--ink);
+  padding-block: clamp(1.5rem, 4vw, 2.7rem);
+  margin: 2rem 0;
+  scroll-margin-top: 1rem;
+}
+.home-libras-heading { max-width: 48rem; }
+.home-libras-heading p:not(.eyebrow) { line-height: 1.7; }
+.home-libras-picker {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  margin-top: 1rem;
+  padding: .7rem 1rem;
+}
+.home-libras-picker > summary {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  font-weight: 650;
+  color: var(--ink);
+}
+.home-libras-picker[open] > summary { border-bottom: 1px solid var(--line); }
+.home-libras-search { display: grid; gap: .4rem; margin-top: 1rem; font-size: .85rem; }
+.home-libras-search[hidden], .home-libras-list > li[hidden] { display: none !important; }
+.home-libras-search input {
+  all: revert;
+  box-sizing: border-box;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  border: 1px solid var(--line);
+  padding: .65rem;
+  min-height: 44px;
+  width: min(100%, 28rem);
+}
+#libras-search-status { font-size: .8rem; color: var(--muted); }
+.home-libras-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: .5rem;
+}
+.home-libras-list a {
+  display: grid;
+  grid-template-columns: 2rem 2rem minmax(0, 1fr);
+  align-items: center;
+  min-height: 44px;
+  gap: .35rem;
+  padding: .4rem .55rem;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: .8rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  overflow-wrap: anywhere;
+}
+.home-libras-list a:hover { background: var(--soft); }
+.home-libras-list a small { color: var(--muted); }
+.home-libras-list a strong { font-size: 1.05rem; }
+.ep-libras-section a:focus-visible,
+.home-libras-section a:focus-visible,
+.home-libras-section summary:focus-visible,
+.home-libras-search input:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+@container (max-width: 43rem) {
+  .ep-libras-language, .ep-libras-gallery { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 700px) {
+  .ep-libras-language, .ep-libras-gallery { grid-template-columns: minmax(0, 1fr); }
+}
+@media print { .ep-libras-section, .home-libras-section { display: none !important; } }

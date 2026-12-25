@@ -1,0 +1,45 @@
+name: Validar integração Libras
+on:
+  pull_request:
+    paths:
+      - 'elementos/**'
+      - 'assets/libras*'
+      - 'assets/libras/**'
+      - 'assets/colecao/libras/**'
+      - 'index.html'
+      - 'sw.js'
+      - 'scripts/*libras*'
+      - '.github/workflows/validar-libras.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: libras-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  navegador:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validar 118 fichas e 354 gravuras
+        run: python scripts/validate-libras.py
+      - name: Preparar navegador
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps ${{ matrix.browser }}
+      - name: Testar navegação e responsividade
+        run: |
+          python -m http.server 8765 --bind 127.0.0.1 > /tmp/cordel-http.log 2>&1 &
+          python scripts/test-libras-browser.py --browser ${{ matrix.browser }} --output libras-inspecao
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: libras-${{ matrix.browser }}
+          path: libras-inspecao
