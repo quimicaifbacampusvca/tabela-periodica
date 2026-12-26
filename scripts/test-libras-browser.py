@@ -62,6 +62,8 @@ with sync_playwright() as pw:
      assert section.get_by_text('As gravuras são ilustrações didáticas',exact=False).count()==0
      section.locator('summary').click()
     assert page.locator('#libras .ep-letter').count()==len(row['symbol'])
+    hands=section.locator('.ep-letter img').evaluate_all("""imgs=>imgs.map(i=>{const c=document.createElement('canvas');c.width=i.naturalWidth;c.height=i.naturalHeight;const g=c.getContext('2d');g.drawImage(i,0,0);const a=g.getImageData(0,0,c.width,c.height).data;return {background:getComputedStyle(i).backgroundColor,transparent:[a[3], a[4*(c.width-1)+3], a[4*(c.width*(c.height-1))+3], a[a.length-1]].some(v=>v===0)}})""")
+    assert all(v['background']=='rgba(0, 0, 0, 0)' and v['transparent'] for v in hands),hands
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'), 'horizontal overflow'
     assert not errors, errors
     if row['z'] in [1,6,9,11,118] and width in [1440,390]:
@@ -82,6 +84,7 @@ with sync_playwright() as pw:
    page.wait_for_url('**/elementos/carbono/#libras')
    assert page.locator('#libras h2').inner_text()=='O elemento em Libras'
    page.locator('body').evaluate("(b)=>b.dataset.theme='dark'")
+   assert page.locator('#libras .ep-letter img').evaluate('i=>getComputedStyle(i).backgroundColor')=='rgba(0, 0, 0, 0)'
    page.wait_for_function("v=>v.readyState>=1",arg=page.locator("video.ep-libras-player").element_handle(),timeout=20000)
    page.locator('#libras').screenshot(path=str(out/f'carbono-dark-{width}.png'),animations='disabled')
   except Exception as err: failures.append((width,'home',str(err)))
