@@ -178,6 +178,12 @@
 }
 .home-libras-heading { max-width: 48rem; }
 .home-libras-heading p:not(.eyebrow) { line-height: 1.7; }
+/* Download opcional do acervo audiovisual para uso offline. */
+.home-libras-offline { margin: .6rem 0; }
+.home-libras-offline[hidden] { display: none; }
+.home-libras-offline button { padding: .55rem .85rem; border: 1px solid var(--ink); background: var(--paper); color: var(--ink); font: inherit; font-size: .85rem; cursor: pointer; }
+.home-libras-offline button:disabled { opacity: .7; cursor: default; }
+.home-libras-offline p { color: var(--muted); font-size: .75rem; margin: .25rem 0; }
 .home-libras-picker {
   border: 1px solid var(--line);
   background: var(--surface);

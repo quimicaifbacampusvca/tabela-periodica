@@ -38,6 +38,22 @@ jobs:
         run: |
           python scripts/serve-libras-test.py > /tmp/cordel-http.log 2>&1 &
           python scripts/test-libras-browser.py --browser ${{ matrix.browser }} --output libras-inspecao
+      - name: Testar PWA e acervo completo offline
+        if: matrix.browser == 'chromium'
+        run: |
+          if ! curl -fsS http://127.0.0.1:8765/ >/dev/null; then
+            python scripts/serve-libras-test.py > /tmp/cordel-pwa-http.log 2>&1 &
+            for attempt in $(seq 1 20); do
+              curl -fsS http://127.0.0.1:8765/ >/dev/null && break
+              sleep 1
+            done
+          fi
+          python scripts/test-libras-pwa.py --output libras-pwa-inspecao
+      - uses: actions/upload-artifact@v4
+        if: always() && matrix.browser == 'chromium'
+        with:
+          name: libras-pwa-offline
+          path: libras-pwa-inspecao
       - uses: actions/upload-artifact@v4
         if: always()
         with:

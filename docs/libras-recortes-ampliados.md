@@ -7,3 +7,7 @@ Os 118 recortes ampliados preservam as legendas incorporadas à imagem e os trec
 Validação técnica: 118 arquivos únicos; 32.332 quadros; 1.078,811 s acumulados (17min59s); identidade da legenda visual conferida para 118/118. Foram identificadas 15 contextualizações. A correspondência técnica não é validação linguística dos sinais. [Manifesto de intervalos, integridade e atribuição](../assets/libras/referencias-ufsm.json).
 
 **Autoria e reutilização:** os vídeos não são autorais do Cordel. Houve pedido de autorização de reutilização, mas a resposta da UFSM ainda não foi confirmada. A revisão linguística também permanece pendente.
+
+## PWA e acesso offline
+
+O aplicativo mantém o cache básico do Cordel e o pacote audiovisual de Libras separado (118 vídeos + 354 imagens, cerca de 76 MB). Os arquivos visitados online são armazenados completos sob demanda, inclusive quando o player faz uma requisição de intervalo. Na seção **O elemento em Libras**, o botão **Baixar Libras offline** permite salvar o conjunto completo; o progresso indica quantos dos 472 recursos estão efetivamente no cache. A atualização do app-shell não invalida o pacote de mídia quando sua versão não mudou. A referência ao vídeo original externo ainda exige conexão.

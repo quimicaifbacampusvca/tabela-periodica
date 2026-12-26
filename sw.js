@@ -1,4 +1,6 @@
-const CACHE = "cordel-varal-v92-libras-ampliados";
+const CACHE = "cordel-varal-v93-libras-offline";
+// Keep the media pack across unrelated app-shell updates. Bump only when Libras media changes.
+const LIBRAS_MEDIA_CACHE = "cordel-libras-media-v1";
 const ROOT = new URL("./", self.location.href).href;
 // Critical UI files must be revalidated online, not served indefinitely from
 // an older app-shell cache. Offline fallback keeps the PWA usable.
@@ -636,9 +638,11 @@ self.addEventListener("install", (event) => {
   event.waitUntil(
     caches
       .open(CACHE)
-      .then((cache) =>
-        cache.addAll(FILES.map((p) => new Request(new URL(p, ROOT).href, { cache: "reload" })))
-      )
+      .then(async (cache) => {
+        // Keep mobile installation within a reasonable number of concurrent requests.
+        for (let i = 0; i < FILES.length; i += 24)
+          await cache.addAll(FILES.slice(i, i + 24).map((p) => new Request(new URL(p, ROOT).href, { cache: "reload" })));
+      })
       .then(() => self.skipWaiting())
   );
 });
@@ -648,7 +652,7 @@ self.addEventListener("activate", (event) => {
       .keys()
       .then((keys) =>
         Promise.all(
-          keys.filter((k) => k.startsWith("cordel-") && k !== CACHE).map((k) => caches.delete(k))
+          keys.filter((k) => k.startsWith("cordel-") && k !== CACHE && k !== LIBRAS_MEDIA_CACHE).map((k) => caches.delete(k))
         )
       )
       .then(() => self.clients.claim())
@@ -685,11 +689,104 @@ async function partialVideo(response, range) {
   headers.delete("Content-Encoding");
   return new Response(buffer.slice(start, end + 1), { status: 206, headers });
 }
+// Libras is a separate optional pack (~76 MB), so the core PWA installation
+// remains lightweight. Media visited online is also cached in full on demand.
+function isLibrasMedia(path) {
+  return /^assets\/libras\/videos-ampliados\/z\d{3}-[a-z]{1,2}\.mp4$/.test(path) ||
+    /^assets\/colecao\/libras\/z\d{3}-libras-[abc]\.webp$/.test(path);
+}
+const mediaDownloads = new Map();
+async function fullLibrasMedia(href) {
+  const cache = await caches.open(LIBRAS_MEDIA_CACHE);
+  const key = new URL(href);
+  key.search = "";
+  const hit = await cache.match(key.href);
+  if (hit && hit.status === 200 && !hit.headers.has("Content-Range")) return hit;
+  if (!mediaDownloads.has(key.href)) {
+    mediaDownloads.set(key.href, (async () => {
+      // Explicitly fetch the whole file, never store a Range/206 response.
+      const response = await fetch(new Request(key.href, { credentials: "same-origin", cache: "no-cache" }));
+      if (response.status !== 200 || response.headers.has("Content-Range")) return response;
+      try { await cache.put(key.href, response.clone()); } catch { /* Quota: still play online. */ }
+      return response;
+    })());
+  }
+  const pending = mediaDownloads.get(key.href);
+  try { return (await pending).clone(); }
+  finally { if (mediaDownloads.get(key.href) === pending) mediaDownloads.delete(key.href); }
+}
+async function librasPackURLs() {
+  const core = await caches.open(CACHE);
+  const getJSON = async (path) => {
+    const response = await core.match(new URL(path, ROOT).href);
+    if (!response) throw new Error("Manifesto de Libras indisponível");
+    return response.json();
+  };
+  const [videos, arts] = await Promise.all([
+    getJSON("assets/libras/referencias-ufsm.json"),
+    getJSON("assets/colecao/libras/manifesto.json")
+  ]);
+  const paths = [
+    ...videos.elementos.map((e) => e.recorte.arquivo),
+    ...arts.assets.map((a) => "assets/colecao/libras/" + a.key)
+  ];
+  const unique = [...new Set(paths)];
+  if (unique.length !== 472 || !unique.every(isLibrasMedia)) throw new Error("Manifesto incompleto");
+  return unique.map((p) => new URL(p, ROOT).href);
+}
+let packDownload = null;
+self.addEventListener("message", (event) => {
+  const type = event.data?.type, port = event.ports[0];
+  if (!port || !["LIBRAS_OFFLINE_STATUS", "LIBRAS_OFFLINE_DOWNLOAD"].includes(type)) return;
+  event.waitUntil((async () => {
+    const urls = await librasPackURLs(), cache = await caches.open(LIBRAS_MEDIA_CACHE);
+    const cached = async () => (await Promise.all(urls.map(async (url) => {
+      const hit = await cache.match(url);
+      return hit?.status === 200 && !hit.headers.has("Content-Range");
+    }))).filter(Boolean).length;
+    let done = await cached();
+    const send = (state, extra = {}) => port.postMessage({ state, done, total: urls.length, ...extra });
+    if (type === "LIBRAS_OFFLINE_STATUS") { send("status"); return; }
+    if (packDownload) { await packDownload; done = await cached(); send("finished"); return; }
+    packDownload = (async () => {
+      const missing = [];
+      for (const url of urls) {
+        const hit = await cache.match(url);
+        if (!hit || hit.status !== 200 || hit.headers.has("Content-Range")) missing.push(url);
+      }
+      for (let i = 0; i < missing.length; i += 6) {
+        const batch = missing.slice(i, i + 6);
+        await Promise.allSettled(batch.map(fullLibrasMedia));
+        done += (await Promise.all(batch.map(async (url) => {
+          const hit = await cache.match(url);
+          return hit?.status === 200 && !hit.headers.has("Content-Range");
+        }))).filter(Boolean).length;
+        send("progress");
+      }
+    })();
+    try { await packDownload; }
+    finally { packDownload = null; }
+    done = await cached();
+    send("finished");
+  })().catch(() => port.postMessage({ state: "error" })));
+});
 self.addEventListener("fetch", (event) => {
   const req = event.request,
     url = new URL(req.url);
   if (req.method !== "GET" || url.origin !== self.location.origin || !url.href.startsWith(ROOT))
     return;
+  const localPath = url.pathname.slice(new URL(ROOT).pathname.length);
+  if (isLibrasMedia(localPath)) {
+    event.respondWith((async () => {
+      try {
+        const full = await fullLibrasMedia(url.href);
+        const range = req.headers.get("range");
+        return full.status === 200 && range && localPath.endsWith(".mp4")
+          ? partialVideo(full, range) : full;
+      } catch { return Response.error(); }
+    })());
+    return;
+  }
   if (req.mode === "navigate") {
     event.respondWith(
       fetch(req)
@@ -727,11 +824,6 @@ self.addEventListener("fetch", (event) => {
         const hit = await cache.match(req, { ignoreSearch: true });
         if (!hit) {
           const response = await fetch(req);
-          // As gravuras complementares não bloqueiam a instalação do aplicativo.
-          // Cada arte consultada online fica disponível no cache para leitura posterior.
-          if (response.ok && /^assets\/colecao\/libras\/z\d{3}-libras-[abc]\.webp$/.test(localPath)) {
-            event.waitUntil(cache.put(req, response.clone()));
-          }
           return response;
         }
         const range = req.headers.get("range");

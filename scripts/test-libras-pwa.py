@@ -1,0 +1,67 @@
+#!/usr/bin/env python3
+"""Validate installation, full optional pack, offline navigation, playback and seek."""
+import argparse,json
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+p=argparse.ArgumentParser();p.add_argument('--base',default='http://127.0.0.1:8765');p.add_argument('--output',default='libras-pwa-inspecao');a=p.parse_args()
+base=a.base.rstrip('/');out=Path(a.output);out.mkdir(parents=True,exist_ok=True)
+root=Path(__file__).resolve().parent.parent
+refs={x['z']:x for x in json.loads((root/'assets/libras/referencias-ufsm.json').read_text())['elementos']}
+fichas=json.loads((root/'assets/elementos-fichas.json').read_text());result={}
+with sync_playwright() as pw:
+ browser=pw.chromium.launch(headless=True)
+ ctx=browser.new_context(viewport={'width':390,'height':844},service_workers='allow',reduced_motion='reduce')
+ page=ctx.new_page()
+ # Seed an outdated app shell to verify automatic cleanup on activation.
+ page.goto(base+'/assets/libras/referencias-ufsm.json',wait_until='domcontentloaded')
+ page.evaluate("async()=>{await caches.open('cordel-varal-v92-libras-ampliados');await caches.open('unrelated-pwa-test')}")
+ page.goto(base+'/',wait_until='domcontentloaded')
+ page.wait_for_function("navigator.serviceWorker.controller?.scriptURL.includes('/sw.js')",timeout=180000)
+ page.wait_for_function("document.getElementById('offline-status')?.textContent.includes('118 elementos')",timeout=60000)
+ keys=page.evaluate("caches.keys()")
+ assert 'cordel-varal-v93-libras-offline' in keys and 'cordel-varal-v92-libras-ampliados' not in keys and 'unrelated-pwa-test' in keys,keys
+ result['core_cache_updated']=True
+ # One visit should automatically save the full media + 3 images for that element.
+ page.goto(base+'/elementos/carbono/#libras',wait_until='domcontentloaded')
+ page.locator('#libras img').evaluate_all("(imgs)=>imgs.forEach(i=>i.loading='eager')")
+ page.wait_for_function("Array.from(document.querySelectorAll('#libras img')).every(i=>i.complete&&i.naturalWidth>0)",timeout=20000)
+ video=page.locator('video.ep-libras-player')
+ page.wait_for_function("v=>v.readyState>=1",arg=video.element_handle(),timeout=25000)
+ page.wait_for_function("""async()=>{const c=await caches.open('cordel-libras-media-v1'); const keys=await c.keys();return keys.some(r=>r.url.endsWith('/z006-c.mp4'))&&keys.filter(r=>r.url.includes('z006-libras-')).length===3}""",timeout=25000)
+ result['visited_media_saved']=True
+ page.goto(base+'/#libras',wait_until='domcontentloaded')
+ button=page.locator('#libras-offline-download');page.wait_for_function("!document.getElementById('libras-offline-download').disabled",timeout=60000)
+ button.click()
+ page.wait_for_function("document.getElementById('libras-offline-status')?.textContent.includes('pronto para uso offline')",timeout=180000)
+ counts=page.evaluate("""async()=>{const c=await caches.open('cordel-libras-media-v1'),keys=await c.keys();return {videos:keys.filter(r=>r.url.endsWith('.mp4')).length,images:keys.filter(r=>r.url.endsWith('.webp')).length}}""")
+ assert counts=={'videos':118,'images':354},counts
+ page.locator('.home-libras-section').screenshot(path=str(out/'menu-libras-offline.png'),animations='disabled')
+ result['offline_pack']=counts
+ ctx.set_offline(True)
+ verified=[]
+ for z in [1,6,9,118]:
+  e=fichas[z-1];ref=refs[z]['recorte']
+  page.goto(base+'/elementos/'+e['slug']+'/#libras',wait_until='domcontentloaded',timeout=30000)
+  assert page.locator('#libras .ep-libras-art').count()==4
+  page.locator('#libras img').evaluate_all("(imgs)=>imgs.forEach(i=>i.loading='eager')")
+  page.wait_for_function("Array.from(document.querySelectorAll('#libras img')).every(i=>i.complete&&i.naturalWidth>0)",timeout=10000)
+  video=page.locator('video.ep-libras-player')
+  page.wait_for_function("v=>v.readyState>=1",arg=video.element_handle(),timeout=15000)
+  assert abs(video.evaluate('v=>v.duration')-ref['duracao_s'])<.35
+  target=min(ref['duracao_s']-.7,12)
+  video.evaluate("(v,t)=>{v.currentTime=t;v.muted=true}",target)
+  page.wait_for_function("([v,t])=>!v.seeking&&v.readyState>=2&&Math.abs(v.currentTime-t)<.35",arg=[video.element_handle(),target],timeout=15000)
+  video.evaluate("async v=>{await v.play()}")
+  page.wait_for_function("([v,t])=>v.currentTime>t+.1",arg=[video.element_handle(),target],timeout=15000)
+  video.evaluate('v=>v.pause()')
+  probe=page.evaluate("""async()=>{const src=document.querySelector('video.ep-libras-player source').src;const r=await fetch(src,{headers:{Range:'bytes=0-31'}});let b=new Uint8Array(await r.arrayBuffer());return {status:r.status,range:r.headers.get('content-range'),size:b.length,ftyp:String.fromCharCode(...b.slice(4,8))}}""")
+  assert probe['status']==206 and probe['size']==32 and probe['ftyp']=='ftyp' and probe['range']==f"bytes 0-31/{ref['bytes']}",probe
+  if z==6:page.locator('#libras').screenshot(path=str(out/'carbono-offline-390.png'),animations='disabled')
+  verified.append(z)
+ result['offline_playback_and_seek']=verified
+ page.goto(base+'/#libras',wait_until='domcontentloaded')
+ page.wait_for_function("document.getElementById('libras-offline-status')?.textContent.includes('pronto para uso offline')",timeout=15000)
+ result['offline_menu_persists']=True
+ ctx.close();browser.close()
+(out/'result.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
+print(json.dumps(result,ensure_ascii=False))
