@@ -37,7 +37,9 @@
       .then(async (reg) => {
         await navigator.serviceWorker.ready;
         offline.textContent =
-          'Conteúdo disponível offline neste navegador: índice e 118 elementos.';
+          'Conteúdo básico disponível offline: índice e 118 elementos.';
+        if (offline.nextElementSibling?.matches('p'))
+          offline.nextElementSibling.textContent = 'Libras: os recursos consultados são salvos neste aparelho. Para baixar o acervo completo, acesse O elemento em Libras na página inicial.';
         if (reg.waiting) offline.textContent = 'Nova versão pronta. Feche e reabra para atualizar.';
       })
       .catch(() => {
