@@ -56,6 +56,10 @@ for e in f:
  assert video.get('aria-label') and 'controls' in video and 'playsinline' in video and 'autoplay' not in video,path
  assert re.fullmatch('[0-9a-f]{40}',ref['git_blob_sha']) and ref['duracao_s']>0,path
  assert sec.count('<details class="ep-libras-source ep-libras-details">')==1,path
+ assert '<summary>Contextos das gravuras</summary>' in sec,path
+ assert 'ep-libras-contexts' in sec and 'ep-libras-reference' not in sec,path
+ assert 'As gravuras são ilustrações didáticas' not in sec and 'Intervalo do vídeo original:' not in sec,path
+ assert '<h4>Datilologia</h4>' not in sec and '<h4>Vídeo de origem' not in sec,path
  visible=re.sub(r'<details.*?</details>','',sec,flags=re.S)
  assert len(re.findall(r'\S+',re.sub(r'<[^>]+>',' ',visible)))<=44,path
  credit=re.search(r'<a class="ep-libras-video-credit" href="([^"]+)"[^>]*>Fonte: Projeto Tabela Periódica em Libras \(UFSM\)',sec)
@@ -63,7 +67,12 @@ for e in f:
  assert sec.index('ep-libras-video-credit')>sec.index('</video>') and sec.index('ep-libras-video-credit')<sec.index('<details'),path
  assert '#libras' in p.links
 home=Parse();home.feed((ROOT/'index.html').read_text())
-assert '#libras' in home.links and len([x for x in home.links if x.startswith('elementos/') and x.endswith('/#libras')])==118
+home_html=(ROOT/'index.html').read_text()
+menu=re.search(r'<details id="home-menu"[\s\S]*?</details',home_html)
+assert menu and '#libras' not in menu.group() and 'O elemento em Libras' not in menu.group()
+assert 'Acessibilidade' in menu.group() and 'Instalar aplicativo' in menu.group()
+assert 'id="libras"' in home_html and 'id="libras-offline-download"' in home_html
+assert len([x for x in home.links if x.startswith('elementos/') and x.endswith('/#libras')])==118
 assert len({x['recorte']['url'] for x in refs.values()})==118
 assert len(list((ROOT/'assets/libras/videos-ampliados').glob('*.mp4')))==118
 assert len({x['recorte']['sha256'] for x in refs.values()})==118

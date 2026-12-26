@@ -57,7 +57,9 @@ with sync_playwright() as pw:
     assert len(section.inner_text().split())<=44
     if row['z']==6:
      section.locator('summary').click()
-     assert section.get_by_text('Autorização de reutilização solicitada, resposta não confirmada; revisão linguística pendente.',exact=False).is_visible()
+     assert section.locator('.ep-libras-contexts').is_visible()
+     assert section.locator('.ep-libras-reference').count()==0
+     assert section.get_by_text('As gravuras são ilustrações didáticas',exact=False).count()==0
      section.locator('summary').click()
     assert page.locator('#libras .ep-letter').count()==len(row['symbol'])
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'), 'horizontal overflow'
@@ -69,7 +71,10 @@ with sync_playwright() as pw:
   try:
    page.goto(base+'/',wait_until='domcontentloaded')
    page.locator('#home-menu summary').click()
-   page.locator('#home-menu a[href="#libras"]').click()
+   assert page.locator('#home-menu a[href="#libras"]').count()==0
+   assert page.locator('#home-menu .home-menu-panel').get_by_role('button',name='Acessibilidade').is_visible()
+   assert page.locator('#home-menu .home-menu-panel').get_by_role('button',name='Instalar aplicativo').is_visible()
+   page.locator('#home-menu summary').click()
    page.locator('#libras .home-libras-picker summary').click()
    page.locator('#libras-search').fill('carbono')
    assert page.locator('.home-libras-list li:visible').count()==1
