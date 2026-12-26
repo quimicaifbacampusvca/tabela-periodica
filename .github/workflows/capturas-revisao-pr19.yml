@@ -1,0 +1,61 @@
+name: Revisão visual focada PR 19
+on:
+  push:
+    branches: [revisao-visual-pr19]
+permissions:
+  contents: read
+jobs:
+  capturas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Preparar Chromium
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Capturar menu restaurado e contextos do Lítio
+        run: |
+          python scripts/serve-libras-test.py > /tmp/cordel-review.log 2>&1 &
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          from pathlib import Path
+          import json
+          out=Path('revisao-visual'); out.mkdir(exist_ok=True)
+          base='http://127.0.0.1:8765'
+          with sync_playwright() as pw:
+              browser=pw.chromium.launch(headless=True)
+              for width,height in [(390,844),(1440,900)]:
+                  ctx=browser.new_context(viewport={'width':width,'height':height},service_workers='block',reduced_motion='reduce')
+                  page=ctx.new_page()
+                  page.goto(base+'/',wait_until='domcontentloaded')
+                  page.locator('#home-menu summary').click()
+                  assert page.locator('#home-menu a[href="#libras"]').count()==0
+                  assert page.locator('#home-menu .home-menu-panel').get_by_role('button',name='Acessibilidade').is_visible()
+                  assert page.locator('#home-menu .home-menu-panel').get_by_role('button',name='Instalar aplicativo').is_visible()
+                  page.screenshot(path=str(out/f'menu-principal-{width}.png'),animations='disabled')
+                  page.goto(base+'/elementos/litio/#libras',wait_until='domcontentloaded')
+                  sec=page.locator('#libras')
+                  sec.locator('img').evaluate_all("(imgs)=>imgs.forEach(i=>i.loading='eager')")
+                  page.wait_for_function("Array.from(document.querySelectorAll('#libras img')).every(i=>i.complete&&i.naturalWidth>0)",timeout=15000)
+                  video=sec.locator('video.ep-libras-player')
+                  page.wait_for_function("v=>v.readyState>=1",arg=video.element_handle(),timeout=20000)
+                  video.evaluate("v=>{v.currentTime=10;v.muted=true}")
+                  page.wait_for_function("v=>!v.seeking&&v.readyState>=2",arg=video.element_handle(),timeout=10000)
+                  sec.locator('summary').click()
+                  assert sec.locator('.ep-libras-contexts').is_visible()
+                  assert sec.locator('.ep-libras-reference').count()==0
+                  assert "As gravuras são ilustrações didáticas" not in sec.inner_text()
+                  assert sec.locator('a.ep-libras-video-credit').is_visible()
+                  sec.screenshot(path=str(out/f'litio-contextos-{width}.png'),animations='disabled')
+                  ctx.close()
+              browser.close()
+          (out/'resultado.json').write_text(json.dumps({'snapshot':'df0c69911536e840fac42fc1576ef73ae8d32172','menu':'original, sem atalho Libras','litio':'contextos abertos, sem bloco removido, crédito visível'},ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: revisao-visual-pr19
+          path: revisao-visual
