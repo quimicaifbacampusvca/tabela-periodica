@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify the static Cordel Libras sections; no third-party video is redistributed."""
+"""Verify Libras sections, expanded video integrity, source attribution and navigation."""
 from pathlib import Path
 from html.parser import HTMLParser
 import collections, json, re, hashlib, math, html
@@ -46,7 +46,13 @@ for e in f:
  sources=[x for x in p.sources if x.get('type')=='video/mp4']
  assert len(sources)==1 and sources[0]['src']==ref['url'],path
  u=urlparse(ref['url'])
- assert u.scheme=='https' and u.netloc=='raw.githubusercontent.com' and u.path=='/quimicaifbacampusvca/raizes-da-materia/2f2e817ba21c81158cd101563d91eee330bc62cd/'+ref['arquivo'],path
+ assert not u.scheme and not u.netloc and u.path=='../../'+ref['arquivo'],path
+ assert ref['arquivo']==f'assets/libras/videos-ampliados/z{e["z"]:03d}-{e["symbol"].lower()}.mp4',path
+ clip=ROOT/ref['arquivo']
+ assert clip.is_file() and clip.stat().st_size==ref['bytes'] and hashlib.sha256(clip.read_bytes()).hexdigest()==ref['sha256'],clip
+ assert ref['legendas_originais'] is True and ref['correspondencia_legenda_iou']>=.937,clip
+ assert abs(ref['duracao_s']-(refs[e['z']]['fim_exclusivo_s']-refs[e['z']]['inicio_s']))<.10,clip
+ assert refs[e['z']]['url']==f'https://www.youtube.com/watch?v=5fJk5y7ufbA&t={math.floor(refs[e["z"]]["inicio_s"])}s',path
  assert video.get('aria-label') and 'controls' in video and 'playsinline' in video and 'autoplay' not in video,path
  assert re.fullmatch('[0-9a-f]{40}',ref['git_blob_sha']) and ref['duracao_s']>0,path
  assert sec.count('<details class="ep-libras-source ep-libras-details">')==1,path
@@ -59,6 +65,11 @@ for e in f:
 home=Parse();home.feed((ROOT/'index.html').read_text())
 assert '#libras' in home.links and len([x for x in home.links if x.startswith('elementos/') and x.endswith('/#libras')])==118
 assert len({x['recorte']['url'] for x in refs.values()})==118
-assert collections.Counter(x['recorte']['arquivo'].split('/')[0] for x in refs.values())=={'archive':68,'public':50}
-assert not list((ROOT/'assets/libras').rglob('*.mp4'))
-print('118 fichas, 354 artes complementares íntegras, 24 matrizes de letras, menu 01–07, 118 recortes existentes vinculados (50 públicos + 68 arquivados), sem duplicar MP4 no Cordel.')
+assert len(list((ROOT/'assets/libras/videos-ampliados').glob('*.mp4')))==118
+assert len({x['recorte']['sha256'] for x in refs.values()})==118
+assert sum(x['recorte']['quadros'] for x in refs.values())==32332
+assert sum(x['recorte']['contextualizacao'] for x in refs.values())==15
+assert abs(sum(x['recorte']['duracao_s'] for x in refs.values())-1078.811066)<.1
+for z in range(1,118):
+ assert abs(refs[z]['fim_exclusivo_s']-refs[z+1]['inicio_s'])<.001
+print('118 fichas, 354 gravuras, 24 letras, 118 vídeos ampliados íntegros, 15 contextualizações, 32.332 quadros e referência original visível.')

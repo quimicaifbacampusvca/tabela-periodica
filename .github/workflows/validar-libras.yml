@@ -36,7 +36,7 @@ jobs:
           python -m playwright install --with-deps ${{ matrix.browser }}
       - name: Testar navegação e responsividade
         run: |
-          python -m http.server 8765 --bind 127.0.0.1 > /tmp/cordel-http.log 2>&1 &
+          python scripts/serve-libras-test.py > /tmp/cordel-http.log 2>&1 &
           python scripts/test-libras-browser.py --browser ${{ matrix.browser }} --output libras-inspecao
       - uses: actions/upload-artifact@v4
         if: always()

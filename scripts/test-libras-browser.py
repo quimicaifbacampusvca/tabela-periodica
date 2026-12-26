@@ -14,7 +14,7 @@ base=A.base.rstrip('/');data=json.loads((ROOT/'assets/elementos-fichas.json').re
 checks=[];failures=[];playback=[]
 source_refs={x['z']:x for x in json.loads((ROOT/'assets/libras/referencias-ufsm.json').read_text())['elementos']}
 refs={z:x['recorte'] for z,x in source_refs.items()}
-representatives=[data[i-1] for i in [1,6,11,26,53,92,104,118]]
+representatives=[data[i-1] for i in [1,6,9,11,26,53,92,104,118]]
 with sync_playwright() as pw:
  browser=getattr(pw,A.browser).launch(headless=True)
  for width,height,items in [(1440,900,data if A.all and A.browser=='chromium' else representatives),(390,844,representatives),(320,568,[data[i-1] for i in [1,6,11,118]])]:
@@ -41,22 +41,28 @@ with sync_playwright() as pw:
     info=video.evaluate("v=>({duration:v.duration,error:v.error?.message||null,width:v.videoWidth,height:v.videoHeight})")
     assert not info['error'] and info['width']>0 and info['height']>0,info
     assert abs(info['duration']-refs[row['z']]['duracao_s'])<.35,info
-    # Actual playback of representative public and archived clips on each browser.
-    if width==1440 and row['z'] in [6,11,26,104,118]:
+    # Actual playback and seek within representative expanded clips on each browser.
+    if width==1440 and row['z'] in [1,6,9,11,26,104,118]:
      video.evaluate("async v=>{v.muted=true;await v.play()}")
      page.wait_for_function("v=>v.currentTime>.15",arg=video.element_handle(),timeout=15000)
+     video.evaluate("v=>v.pause()")
+     target=min(info['duration']-.7, 12 if row['z'] in [1,6,9,26] else info['duration']/2)
+     video.evaluate("(v,t)=>{v.currentTime=t}",target)
+     page.wait_for_function("([v,t])=>!v.seeking && v.readyState>=2 && Math.abs(v.currentTime-t)<.35",arg=[video.element_handle(),target],timeout=15000)
+     video.evaluate("async v=>{await v.play()}")
+     page.wait_for_function("([v,t])=>v.currentTime>t+.12",arg=[video.element_handle(),target],timeout=15000)
      video.evaluate("v=>v.pause()")
      playback.append(row['z'])
     assert section.locator('details:not([open])').count()==1
     assert len(section.inner_text().split())<=44
     if row['z']==6:
      section.locator('summary').click()
-     assert section.get_by_text('Autorização de reutilização e revisão linguística pendentes.',exact=False).is_visible()
+     assert section.get_by_text('Autorização de reutilização solicitada, resposta não confirmada; revisão linguística pendente.',exact=False).is_visible()
      section.locator('summary').click()
     assert page.locator('#libras .ep-letter').count()==len(row['symbol'])
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'), 'horizontal overflow'
     assert not errors, errors
-    if row['z'] in [6,11,118] and width in [1440,390]:
+    if row['z'] in [1,6,9,11,118] and width in [1440,390]:
       section.screenshot(path=str(out/f'{row["slug"]}-{width}.png'),animations='disabled')
     checks.append((width,row['z']))
    except Exception as err:failures.append((width,row['z'],str(err)))
