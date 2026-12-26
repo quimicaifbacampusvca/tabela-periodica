@@ -1,4 +1,4 @@
-const CACHE = "cordel-varal-v93-libras-offline";
+const CACHE = "cordel-varal-v94-libras-offline";
 // Keep the media pack across unrelated app-shell updates. Bump only when Libras media changes.
 const LIBRAS_MEDIA_CACHE = "cordel-libras-media-v1";
 const ROOT = new URL("./", self.location.href).href;

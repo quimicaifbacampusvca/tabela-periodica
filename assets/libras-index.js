@@ -62,14 +62,28 @@
       button.disabled = true;
     }
   }
+  let refreshVersion = 0, downloading = false;
   async function refresh() {
-    try { show(await request('LIBRAS_OFFLINE_STATUS')); }
-    catch { info.textContent = 'O acesso offline de Libras ainda não está preparado.'; button.disabled = !navigator.onLine; }
+    if (downloading) return;
+    const version = ++refreshVersion;
+    try {
+      const data = await request('LIBRAS_OFFLINE_STATUS');
+      if (version === refreshVersion && !downloading) show(data);
+    } catch {
+      // An older active worker may not yet speak this protocol during an update.
+      if (version !== refreshVersion || downloading) return;
+      info.textContent = 'O acesso offline de Libras ainda não está preparado.';
+      button.disabled = !navigator.onLine;
+    }
   }
   button.onclick = async () => {
+    if (downloading) return;
+    downloading = true;
+    refreshVersion++;
     button.disabled = true;
     try { show(await request('LIBRAS_OFFLINE_DOWNLOAD')); }
     catch { info.textContent = 'Download interrompido. Tente novamente quando estiver conectado.'; button.disabled = !navigator.onLine; }
+    finally { downloading = false; }
   };
   window.addEventListener('online', refresh);
   window.addEventListener('offline', refresh);

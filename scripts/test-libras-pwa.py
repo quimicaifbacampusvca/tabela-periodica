@@ -14,13 +14,15 @@ with sync_playwright() as pw:
  page=ctx.new_page()
  # Seed an outdated app shell to verify automatic cleanup on activation.
  page.goto(base+'/assets/libras/referencias-ufsm.json',wait_until='domcontentloaded')
- page.evaluate("async()=>{await caches.open('cordel-varal-v92-libras-ampliados');await caches.open('unrelated-pwa-test')}")
+ page.evaluate("async()=>{await caches.open('cordel-varal-v93-libras-offline');await caches.open('unrelated-pwa-test');const c=await caches.open('cordel-libras-media-v1');const url=new URL('/assets/libras/videos-ampliados/z001-h.mp4',location.href);const r=await fetch(url);if(r.status!==200)throw Error('seed media failed');await c.put(url,r)}")
  page.goto(base+'/',wait_until='domcontentloaded')
  page.wait_for_function("navigator.serviceWorker.controller?.scriptURL.includes('/sw.js')",timeout=180000)
  page.wait_for_function("document.getElementById('offline-status')?.textContent.includes('118 elementos')",timeout=60000)
  keys=page.evaluate("caches.keys()")
- assert 'cordel-varal-v93-libras-offline' in keys and 'cordel-varal-v92-libras-ampliados' not in keys and 'unrelated-pwa-test' in keys,keys
+ assert 'cordel-varal-v94-libras-offline' in keys and 'cordel-varal-v93-libras-offline' not in keys and 'unrelated-pwa-test' in keys,keys
+ assert page.evaluate("async()=>{const c=await caches.open('cordel-libras-media-v1');return (await c.keys()).some(r=>r.url.endsWith('/z001-h.mp4'))}")
  result['core_cache_updated']=True
+ result['prior_media_retained']=True
  # One visit should automatically save the full media + 3 images for that element.
  page.goto(base+'/elementos/carbono/#libras',wait_until='domcontentloaded')
  page.locator('#libras img').evaluate_all("(imgs)=>imgs.forEach(i=>i.loading='eager')")
