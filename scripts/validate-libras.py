@@ -2,7 +2,7 @@
 """Verify the static Cordel Libras sections; no third-party video is redistributed."""
 from pathlib import Path
 from html.parser import HTMLParser
-import collections, json, re, hashlib, math
+import collections, json, re, hashlib, math, html
 from urllib.parse import urlparse
 ROOT=Path(__file__).resolve().parent.parent
 class Parse(HTMLParser):
@@ -51,7 +51,10 @@ for e in f:
  assert re.fullmatch('[0-9a-f]{40}',ref['git_blob_sha']) and ref['duracao_s']>0,path
  assert sec.count('<details class="ep-libras-source ep-libras-details">')==1,path
  visible=re.sub(r'<details.*?</details>','',sec,flags=re.S)
- assert len(re.findall(r'\S+',re.sub(r'<[^>]+>',' ',visible)))<=35,path
+ assert len(re.findall(r'\S+',re.sub(r'<[^>]+>',' ',visible)))<=44,path
+ credit=re.search(r'<a class="ep-libras-video-credit" href="([^"]+)"[^>]*>Fonte: Projeto Tabela Periódica em Libras \(UFSM\)',sec)
+ assert credit and html.unescape(credit.group(1))==refs[e['z']]['url'],path
+ assert sec.index('ep-libras-video-credit')>sec.index('</video>') and sec.index('ep-libras-video-credit')<sec.index('<details'),path
  assert '#libras' in p.links
 home=Parse();home.feed((ROOT/'index.html').read_text())
 assert '#libras' in home.links and len([x for x in home.links if x.startswith('elementos/') and x.endswith('/#libras')])==118

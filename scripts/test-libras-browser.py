@@ -12,7 +12,8 @@ P.add_argument('--all',action='store_true',help='Percorrer todas as fichas no de
 A=P.parse_args();ROOT=Path(__file__).resolve().parent.parent
 base=A.base.rstrip('/');data=json.loads((ROOT/'assets/elementos-fichas.json').read_text());out=Path(A.output);out.mkdir(parents=True,exist_ok=True)
 checks=[];failures=[];playback=[]
-refs={x['z']:x['recorte'] for x in json.loads((ROOT/'assets/libras/referencias-ufsm.json').read_text())['elementos']}
+source_refs={x['z']:x for x in json.loads((ROOT/'assets/libras/referencias-ufsm.json').read_text())['elementos']}
+refs={z:x['recorte'] for z,x in source_refs.items()}
 representatives=[data[i-1] for i in [1,6,11,26,53,92,104,118]]
 with sync_playwright() as pw:
  browser=getattr(pw,A.browser).launch(headless=True)
@@ -33,6 +34,9 @@ with sync_playwright() as pw:
     assert video.count()==1 and video.locator('source').get_attribute('src')==refs[row['z']]['url']
     assert video.bounding_box()['height']>=200 and video.bounding_box()['width']>=200
     assert video.get_attribute('controls') is not None
+    credit=section.locator('a.ep-libras-video-credit')
+    assert credit.is_visible() and credit.get_attribute('href')==source_refs[row['z']]['url']
+    assert credit.bounding_box()['y']>=video.bounding_box()['y']+video.bounding_box()['height']-1
     page.wait_for_function("v=>v.readyState>=1 || v.error!==null",arg=video.element_handle(),timeout=20000)
     info=video.evaluate("v=>({duration:v.duration,error:v.error?.message||null,width:v.videoWidth,height:v.videoHeight})")
     assert not info['error'] and info['width']>0 and info['height']>0,info
@@ -44,10 +48,10 @@ with sync_playwright() as pw:
      video.evaluate("v=>v.pause()")
      playback.append(row['z'])
     assert section.locator('details:not([open])').count()==1
-    assert len(section.inner_text().split())<=35
+    assert len(section.inner_text().split())<=44
     if row['z']==6:
      section.locator('summary').click()
-     assert section.get_by_text('Abrir vídeo original').is_visible()
+     assert section.get_by_text('Autorização de reutilização e revisão linguística pendentes.',exact=False).is_visible()
      section.locator('summary').click()
     assert page.locator('#libras .ep-letter').count()==len(row['symbol'])
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'), 'horizontal overflow'

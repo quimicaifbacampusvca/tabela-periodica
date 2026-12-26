@@ -70,6 +70,18 @@
   background: #111;
   object-fit: contain;
 }
+/* Crédito e referência do vídeo original: sempre visíveis, sem texto adicional. */
+.ep-libras-video-credit {
+  display: block;
+  margin: .4rem 0 0;
+  padding: .25rem 0;
+  font-size: .75rem;
+  line-height: 1.35;
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: .12em;
+  overflow-wrap: anywhere;
+}
 .ep-libras-gallery-heading {
   display: flex;
   align-items: baseline;
