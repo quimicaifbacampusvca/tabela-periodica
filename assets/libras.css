@@ -46,7 +46,7 @@
   width: 100%;
   height: clamp(92px, 15vw, 145px);
   object-fit: contain;
-  background: #fff;
+  background: transparent;
   box-sizing: border-box;
 }
 .ep-letter strong {

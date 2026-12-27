@@ -4,6 +4,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 import collections, json, re, hashlib, math, html
 from urllib.parse import urlparse
+from PIL import Image
 ROOT=Path(__file__).resolve().parent.parent
 class Parse(HTMLParser):
  def __init__(self): super().__init__(); self.ids=[];self.sections=[];self.img=[];self.links=[];self.iframes=[];self.videos=[];self.sources=[]
@@ -21,6 +22,22 @@ f=json.loads((ROOT/'assets/elementos-fichas.json').read_text())
 r=json.loads((ROOT/'assets/libras/referencias-ufsm.json').read_text())
 refs={x['z']:x for x in r['elementos']}
 assert len(f)==len(refs)==118 and m['count']==354
+# As letras devem ser realmente transparentes, não apenas WebP com fundo branco.
+expected_letters=set(''.join(x['symbol'].upper() for x in f))
+letter_files={p.stem:p for p in (ROOT/'assets/libras/datilologia').glob('*.webp')}
+assert set(letter_files)==expected_letters and len(letter_files)==24
+for ch,p in letter_files.items():
+ with Image.open(p) as im:
+  assert im.mode=='RGBA', (ch,im.mode)
+  hist=im.getchannel('A').histogram()
+  total=im.width*im.height
+  assert hist[0]/total>.08 and sum(hist[245:])/total>.15, (ch,hist[0],total)
+  assert max(im.size)==600, (ch,im.size)
+css=(ROOT/'assets/libras.css').read_text()
+letter_css=re.search(r'\.ep-letter img\s*\{([^}]+)\}',css)
+assert letter_css and re.search(r'background:\s*transparent\s*;',letter_css.group(1))
+assert 'cordel-varal-v96-datilologia-transparente' in (ROOT/'sw.js').read_text()
+assert 'cordel-libras-media-v1' in (ROOT/'sw.js').read_text()
 assert collections.Counter(x['z'] for x in m['assets'])=={z:3 for z in range(1,119)}
 assert len({x['key'] for x in m['assets']})==354
 for a in m['assets']:
@@ -81,4 +98,4 @@ assert sum(x['recorte']['contextualizacao'] for x in refs.values())==15
 assert abs(sum(x['recorte']['duracao_s'] for x in refs.values())-1078.811066)<.1
 for z in range(1,118):
  assert abs(refs[z]['fim_exclusivo_s']-refs[z+1]['inicio_s'])<.001
-print('118 fichas, 354 gravuras, 24 letras, 118 vídeos ampliados íntegros, 15 contextualizações, 32.332 quadros e referência original visível.')
+print('118 fichas, 354 gravuras, 24 letras transparentes, 118 vídeos ampliados íntegros, 15 contextualizações, 32.332 quadros e referência original visível.')
