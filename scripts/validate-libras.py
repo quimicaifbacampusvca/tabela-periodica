@@ -36,7 +36,7 @@ for ch,p in letter_files.items():
 css=(ROOT/'assets/libras.css').read_text()
 letter_css=re.search(r'\.ep-letter img\s*\{([^}]+)\}',css)
 assert letter_css and re.search(r'background:\s*transparent\s*;',letter_css.group(1))
-assert 'cordel-varal-v96-datilologia-transparente' in (ROOT/'sw.js').read_text()
+assert 'cordel-varal-v97-origem-visual' in (ROOT/'sw.js').read_text()
 assert 'cordel-libras-media-v1' in (ROOT/'sw.js').read_text()
 assert collections.Counter(x['z'] for x in m['assets'])=={z:3 for z in range(1,119)}
 assert len({x['key'] for x in m['assets']})==354
