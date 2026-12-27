@@ -14,17 +14,21 @@ with sync_playwright() as pw:
  page=ctx.new_page()
  # Seed an outdated app shell to verify automatic cleanup on activation.
  page.goto(base+'/assets/libras/referencias-ufsm.json',wait_until='domcontentloaded')
- page.evaluate("async()=>{const old=await caches.open('cordel-varal-v95-home-menu');await old.put(new URL('/assets/libras/datilologia/H.webp',location.href),new Response('stale opaque image'));await caches.open('unrelated-pwa-test');const c=await caches.open('cordel-libras-media-v1');const url=new URL('/assets/libras/videos-ampliados/z001-h.mp4',location.href);const r=await fetch(url);if(r.status!==200)throw Error('seed media failed');await c.put(url,r)}")
+ page.evaluate("async()=>{const old=await caches.open('cordel-varal-v96-datilologia-transparente');await old.put(new URL('/assets/libras/datilologia/H.webp',location.href),new Response('stale opaque image'));await caches.open('unrelated-pwa-test');const c=await caches.open('cordel-libras-media-v1');const url=new URL('/assets/libras/videos-ampliados/z001-h.mp4',location.href);const r=await fetch(url);if(r.status!==200)throw Error('seed media failed');await c.put(url,r)}")
  page.goto(base+'/',wait_until='domcontentloaded')
  page.wait_for_function("navigator.serviceWorker.controller?.scriptURL.includes('/sw.js')",timeout=180000)
  page.wait_for_function("document.getElementById('offline-status')?.textContent.includes('118 elementos')",timeout=60000)
  keys=page.evaluate("caches.keys()")
- assert 'cordel-varal-v96-datilologia-transparente' in keys and 'cordel-varal-v95-home-menu' not in keys and 'unrelated-pwa-test' in keys,keys
+ assert 'cordel-varal-v97-origem-visual' in keys and 'cordel-varal-v96-datilologia-transparente' not in keys and 'unrelated-pwa-test' in keys,keys
  assert page.evaluate("async()=>{const c=await caches.open('cordel-libras-media-v1');return (await c.keys()).some(r=>r.url.endsWith('/z001-h.mp4'))}")
  expected_matrices={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in (root/'assets/libras/datilologia').glob('*.webp')}
- cached_matrices=page.evaluate("""async()=>{const c=await caches.open('cordel-varal-v96-datilologia-transparente');const keys=(await c.keys()).filter(r=>r.url.includes('/assets/libras/datilologia/'));const res={};for (const r of keys){const b=await (await c.match(r)).arrayBuffer();const h=new Uint8Array(await crypto.subtle.digest('SHA-256',b));res[r.url.split('/').at(-1)]=Array.from(h,x=>x.toString(16).padStart(2,'0')).join('')}return res}""")
+ cached_matrices=page.evaluate("""async()=>{const c=await caches.open('cordel-varal-v97-origem-visual');const keys=(await c.keys()).filter(r=>r.url.includes('/assets/libras/datilologia/'));const res={};for (const r of keys){const b=await (await c.match(r)).arrayBuffer();const h=new Uint8Array(await crypto.subtle.digest('SHA-256',b));res[r.url.split('/').at(-1)]=Array.from(h,x=>x.toString(16).padStart(2,'0')).join('')}return res}""")
  assert cached_matrices==expected_matrices and len(cached_matrices)==24
  result['transparent_matrices_cached']=len(cached_matrices)
+ expected_origin={f:hashlib.sha256((root/f).read_bytes()).hexdigest() for f in ['assets/element-page.js','assets/element-page.css']}
+ cached_origin=page.evaluate("""async files=>{const c=await caches.open('cordel-varal-v97-origem-visual');const res={};for(const f of files){const r=await c.match(new URL(f,location.href));if(!r)throw Error('Not cached: '+f);const h=new Uint8Array(await crypto.subtle.digest('SHA-256',await r.arrayBuffer()));res[f]=Array.from(h,x=>x.toString(16).padStart(2,'0')).join('')}return res}""",list(expected_origin))
+ assert cached_origin==expected_origin
+ result['origin_assets_cached']=True
  result['core_cache_updated']=True
  result['prior_media_retained']=True
  # One visit should automatically save the full media + 3 images for that element.
@@ -49,6 +53,8 @@ with sync_playwright() as pw:
   e=fichas[z-1];ref=refs[z]['recorte']
   page.goto(base+'/elementos/'+e['slug']+'/#libras',wait_until='domcontentloaded',timeout=30000)
   assert page.locator('#libras .ep-libras-art').count()==4
+  assert page.locator('#obtencao .origin-editorial').get_attribute('data-origin-z')==str(z)
+  assert page.locator('#obtencao .origin-journey').count()>=1
   assert page.locator('#libras .ep-letter img').evaluate_all("imgs=>imgs.every(i=>getComputedStyle(i).backgroundColor==='rgba(0, 0, 0, 0)')")
   page.locator('#libras img').evaluate_all("(imgs)=>imgs.forEach(i=>i.loading='eager')")
   page.wait_for_function("Array.from(document.querySelectorAll('#libras img')).every(i=>i.complete&&i.naturalWidth>0)",timeout=10000)
@@ -66,6 +72,7 @@ with sync_playwright() as pw:
   if z==6:page.locator('#libras').screenshot(path=str(out/'carbono-offline-390.png'),animations='disabled')
   verified.append(z)
  result['offline_playback_and_seek']=verified
+ result['origin_paths_offline']=verified
  page.goto(base+'/#libras',wait_until='domcontentloaded')
  page.wait_for_function("document.getElementById('libras-offline-status')?.textContent.includes('pronto para uso offline')",timeout=15000)
  result['offline_menu_persists']=True
